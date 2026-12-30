@@ -1,21 +1,24 @@
-# Ronova Figura Slim — technical pass 1
+# Ronova Figura Slim — Stage 1
 
-This file is a non-destructive Figura-format copy of Alice_Ronova.bbmodel.
+This is an additive first geometry pass built from the preserved Figura Slim base.
 
-## What has been changed
-- Blockbench model format switched from Bedrock to the Figura project format (requires the Figura Format plugin).
-- The embedded texture remains 2048×2048.
-- Both arm base layers are 3 model units wide (Slim/Alex); outer sleeve layers are 3.5 units wide.
-- Arm pivots remain at the vanilla shoulder positions for a Slim-style player rig.
-- The standard body part groups are retained: Head, Body, RightArm, LeftArm, RightLeg, LeftLeg.
+## Files
+- `Alice_Ronova.bbmodel` — untouched original Bedrock source.
+- `Ronova_Figura_Slim.bbmodel` — preserved technical Figura-format base.
+- `Ronova_Figura_Slim_Stage1.bbmodel` — Stage 1 geometry additions.
 
-## Animation compatibility
-- No custom animation clips are added.
-- No vanilla-animation override is enabled.
-- The model is intentionally left without animation tracks so the base player movement is not replaced by custom clips.
+## Stage 1 additions
+- Three connected rear-hair sections and four side-lock sections for added hair volume.
+- A raised collar and front waist band.
+- Separate front, back, and side skirt panels for a layered silhouette.
+- Wrist cuffs attached to the existing right and left arm groups.
+- The original embedded 2048×2048 texture is reused; the texture atlas is not replaced or repacked.
 
-## Important status
-This is a technical compatibility pass, not the final visual polish. It preserves the embedded Alice texture and the model's original six-part body structure. Added hair locks, layered clothing geometry, and any optional physics should be built as separate additions and checked in Blockbench before being called finished.
+## Rig and animation compatibility
+- The six standard root groups remain named `Head`, `Body`, `RightArm`, `LeftArm`, `RightLeg`, and `LeftLeg`.
+- Their original pivots are unchanged.
+- New hair geometry is parented to `Head`; outfit geometry to `Body`; cuffs to the existing arm groups.
+- No custom animation clips, vanilla-animation overrides, or physics are added. This is intended to leave the default Slim player movement in control.
 
-## Open
-Open `Ronova_Figura_Slim.bbmodel` in Blockbench with the Figura Format plugin enabled. Keep `Alice_Ronova.bbmodel` as the untouched source.
+## Status
+This is a geometry/blockout pass, not final polish. Open it in Blockbench with the Figura Format plugin enabled and inspect front, side, and back views for intersections and silhouette. Keep the preserved base branch as the clean fallback.
