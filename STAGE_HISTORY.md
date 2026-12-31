@@ -80,3 +80,7 @@ The user reviewed the main body/clothing draft (`1lEkx6mr4r`) and found that it 
 - Kept chain UV faces in a separate dedicated hardware UV strip; all 24 chain faces remain outside the skirt UV regions.
 - Rebuilt both embedded 2048 atlases and their standalone PNG files in the latest model commit.
 - Latest static validation: 68 cubes, 408 faces, 0 missing UVs, 0 invalid bounds, 0 overlapping UV pairs, 0 chain faces outside their reserved area, six original root groups preserved, no embedded animations changed/added.
+
+
+## Final structural check
+The outliner was cleaned after detecting stale child UUID references from removed Stage10 shells. Latest verification confirms: every group child points to a live element, every element belongs to a root group, 6 original group UUIDs/pivots remain, 68 cubes / 408 faces, 0 missing or out-of-bounds UVs, 0 overlapping UV pairs, all 24 chain faces remain in the dedicated hardware UV strip, and embedded texture PNGs byte-for-byte match the standalone 2048 PNGs. This remains a technical checkpoint, not a Blockbench-render-approved final.

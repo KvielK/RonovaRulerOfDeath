@@ -76,3 +76,7 @@ The canonical reference has been replaced by `Ronovarefbest.png` (1774×887). A 
 - Added small silver cross insignia to the front UV islands of the lower legwear/boot overlay, matching visible cross accents in `Ronovarefbest.png`.
 - Kept Chain_Link_01–04 UVs in their own reserved hardware strip on the details atlas (x 1536–2000, y 1536–1622). This is separate from all skirt islands; validation reports 24/24 chain faces in that region and zero UV intersections.
 - Both 2048 textures are embedded in the latest `.bbmodel` and also stored as separate PNGs. No 1K image is used as the production texture.
+
+
+## Final structural check
+The outliner was cleaned after detecting stale child UUID references from removed Stage10 shells. Latest verification confirms: every group child points to a live element, every element belongs to a root group, 6 original group UUIDs/pivots remain, 68 cubes / 408 faces, 0 missing or out-of-bounds UVs, 0 overlapping UV pairs, all 24 chain faces remain in the dedicated hardware UV strip, and embedded texture PNGs byte-for-byte match the standalone 2048 PNGs. This remains a technical checkpoint, not a Blockbench-render-approved final.

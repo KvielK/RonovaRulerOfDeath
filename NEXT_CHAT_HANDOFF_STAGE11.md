@@ -60,3 +60,7 @@ The user rejected the Magnific main atlas after viewing it in Magnific: it does 
 - Current texture pass adds small silver cross insignia to legwear/boot texture surfaces, matching the source panels.
 - Chain_Link_01–04 UV faces are isolated in the far-right hardware strip of the detail atlas (x 1536–2000, y 1536–1622); all 24 faces stay there, with zero UV overlap against skirt faces.
 - Latest model: 68 cubes, six original groups, two embedded 2048×2048 textures. Validation: 408 faces, no missing or out-of-bounds UVs, no overlaps, chain region check passes, no animation data added.
+
+
+## Final structural check
+The outliner was cleaned after detecting stale child UUID references from removed Stage10 shells. Latest verification confirms: every group child points to a live element, every element belongs to a root group, 6 original group UUIDs/pivots remain, 68 cubes / 408 faces, 0 missing or out-of-bounds UVs, 0 overlapping UV pairs, all 24 chain faces remain in the dedicated hardware UV strip, and embedded texture PNGs byte-for-byte match the standalone 2048 PNGs. This remains a technical checkpoint, not a Blockbench-render-approved final.

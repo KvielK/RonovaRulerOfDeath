@@ -41,3 +41,6 @@ Technical checkpoint only. It still requires visual inspection in Blockbench bef
 - Lower legwear overlay includes small silver cross details drawn from the visual cues in `Ronovarefbest.png`.
 - Torso silhouette uses six gently overlapping profiles; widths 5.4 / 5.0 / 4.4 / 3.4 / 3.5 / 4.7 from upper torso through hips. Four experimental side-flare blocks have been removed.
 - No embedded animations were added. Actual Blockbench visual inspection and Figura/in-game export checks remain outstanding; do not mark final until those checks are complete.
+
+## Final structural check
+The outliner was cleaned after detecting stale child UUID references from removed Stage10 shells. Latest verification confirms: every group child points to a live element, every element belongs to a root group, 6 original group UUIDs/pivots remain, 68 cubes / 408 faces, 0 missing or out-of-bounds UVs, 0 overlapping UV pairs, all 24 chain faces remain in the dedicated hardware UV strip, and embedded texture PNGs byte-for-byte match the standalone 2048 PNGs. This remains a technical checkpoint, not a Blockbench-render-approved final.
