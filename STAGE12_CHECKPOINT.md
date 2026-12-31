@@ -1,15 +1,12 @@
-# Ronova Figura Slim — Stage 12
+# Stage 12 — smooth torso mesh refinement
 
-## Reference-first quality pass
-- Canonical visual source: `Ronovarefbest.png` only. Old low-resolution reference and rejected drafts remain excluded.
-- Model: `Ronova_Figura_Slim_Stage12.bbmodel`.
-- Three independent 2048×2048 maps: main clothing/body, high-density hair/hardware and dedicated face texture.
-- Main UV density selected from 30/29/28/27/26 px per model unit; hair/detail density from 46/44/42/40; chain UVs are isolated in a bottom strip at 24/22/20/18.
-- Front face uses a 1152×1152 UV island; five other head faces each use 420×420. Face no longer shares a low-density island with clothing.
-- Torso sections have gradual widths and greater overlap; both existing continuous charcoal bodice under-panels were fitted to the revised profile.
-- One silver cross moved to the front-left skirt; duplicate boot cross pair removed.
-- Hair crown reduced slightly; left-swept fringe, left back lock and front tail strengthened for a more asymmetric layered silhouette.
-- Six original Figura root group UUIDs and pivots preserved. No arm/leg pivots or animation clips changed.
+- Replaced the cuboid body base, six torso profile cubes, four side contour cubes and two rectangular bodice base shells with one smooth-shaded Figura mesh under the existing Body group.
+- Mesh uses 16 shared circumferential vertices per ring across 13 profile levels; 192 quad faces, common vertex keys and `shading: smooth`.
+- Mesh ring profile shapes upper torso, chest, under-chest, narrow waist and hips with gradual changes; the face UV islands are independent, padded and texture index 0.
+- Existing arm/leg and root group UUIDs/pivots unchanged; mesh is a child of the original Body group. No animation clips added or modified.
+- Main, detail and face textures remain independent 2048×2048 maps. Hair paint was rewritten with broad irregular lock highlights and dark separators; repeated fine barcode stripes were removed.
+- Chain faces remain on a reserved bottom strip of the detail map and do not overlap skirt UV islands.
+- Static checks passed before save: mesh faces are all quads with four vertex refs and four UV positions, all vertex keys exist, all UV bounds positive/in range, no overlapping UV rectangles, texture slots valid, all cube dimensions positive, groups fully referenced, original root UUIDs/pivots preserved.
 
-## Validation requirement
-Do not call this a final render-approved stage until genuine Blockbench and in-game Figura inspection is performed. UV, texture slots, group references and embedded/standalone PNG identity must be checked after GitHub read-back.
+## Compatibility status
+The Blockbench Figura format definition supports meshes and the `smooth` shading mode. The model still needs genuine opening in the user's Blockbench/Figura setup and an in-game check before visual approval; this remote edit cannot substitute for that runtime inspection.
