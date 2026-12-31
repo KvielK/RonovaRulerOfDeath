@@ -22,3 +22,12 @@ Stage 19 remains unchanged. The 2048 PNGs and UV manifest are prepared in the Ch
 2. Apply the 34 per-object UV layouts from the manifest.
 3. Run overlap/bounds checks and inspect front, rear, side and 3/4 views in Blockbench.
 4. Verify Figura export, idle/walk, and Punch before acceptance.
+## User-uploaded replacement atlases and first-pass UV patch
+The user added two further atlas files in commit 0ec7d08c505b411fe3362825f1d9742e5f3d73ee:
+- Пиксельный атлас готических текстур1.png (1254×1254): silver/lavender hair, dark and crimson locks, bows, chains and ornaments.
+- Готический атлас текстур воксельного наряда.png (1254×1254): packed black/crimson costume atlas with bodice, sleeves, skirt, trims and accessories.
+
+A first-pass per-face UV patch is committed as STAGE20_UV_FACE_PATCH.json. It maps six separate face rectangles for each of the 34 additional Stage 19 cubes, using 16 hair/decor slots and 18 costume slots. Static checks confirm 34 unique element UUIDs, six faces per element, and all UV rectangles within the 1254×1254 source bounds.
+
+## Important implementation boundary
+A full .bbmodel with both embedded atlases was attempted, but the GitHub connector transport rejected the ~6.1 MB payload before it could be committed. Therefore no Stage 20 .bbmodel is claimed as saved yet. The UV patch is a separate integration artifact, not a finished Blockbench model. The source atlases are 1254×1254, not 2048×2048; resizing them is still outstanding. The costume atlas is densely packed and its grid allocation is provisional, requiring hand-adjustment after visual inspection.
