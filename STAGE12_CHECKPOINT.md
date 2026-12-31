@@ -1,12 +1,12 @@
 # Stage 12 — smooth torso mesh refinement
 
 - Replaced the cuboid body base, six torso profile cubes, four side contour cubes and two rectangular bodice base shells with one smooth-shaded Figura mesh under the existing Body group.
-- Mesh uses 16 shared circumferential vertices per ring across 13 profile levels; 192 quad faces, common vertex keys and `shading: smooth`.
-- Mesh ring profile shapes upper torso, chest, under-chest, narrow waist and hips with gradual changes; the face UV islands are independent, padded and texture index 0.
-- Existing arm/leg and root group UUIDs/pivots unchanged; mesh is a child of the original Body group. No animation clips added or modified.
-- Main, detail and face textures remain independent 2048×2048 maps. Hair paint was rewritten with broad irregular lock highlights and dark separators; repeated fine barcode stripes were removed.
-- Chain faces remain on a reserved bottom strip of the detail map and do not overlap skirt UV islands.
-- Static checks passed before save: mesh faces are all quads with four vertex refs and four UV positions, all vertex keys exist, all UV bounds positive/in range, no overlapping UV rectangles, texture slots valid, all cube dimensions positive, groups fully referenced, original root UUIDs/pivots preserved.
+- Mesh now uses 24 shared circumferential vertices and 37 Catmull–Rom interpolated profile rings: 888 shared vertices and 864 quad faces. The geometry was refined from the earlier 16×13 blockout to reduce visible horizontal profile steps.
+- The front profile transitions smoothly through shoulder/chest, under-chest, waist and hips; the mesh shares vertex keys across all rings so smooth normals are continuous.
+- Main UV pack includes all mesh faces and remaining clothing faces. Hair/hardware remains a separate detail atlas and the face remains a dedicated third 2048 atlas.
+- Hair texture has a muted silver-lilac ramp, broader irregular locks and sparse highlights; the earlier repetitive thin stripe pattern was toned down.
+- Root Figura groups/pivots and arm/leg pivots preserved; no animation clips changed.
+- Mesh faces are quads, all UVs are mapped, bounds valid and UV rectangles non-overlapping. Chain UVs remain in the reserved lower detail region.
 
 ## Compatibility status
-The Blockbench Figura format definition supports meshes and the `smooth` shading mode. The model still needs genuine opening in the user's Blockbench/Figura setup and an in-game check before visual approval; this remote edit cannot substitute for that runtime inspection.
+Official Figura Model Format declares mesh support and Blockbench mesh supports smooth shading. This version still requires genuine opening in the target Blockbench/Figura setup and an in-game check before visual approval.
