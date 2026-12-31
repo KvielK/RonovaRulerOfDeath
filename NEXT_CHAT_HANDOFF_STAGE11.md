@@ -73,3 +73,12 @@ The outliner was cleaned after detecting stale child UUID references from remove
 - Two 2048×2048 atlases embedded and stored as `Ronova_Main_Shell_2048_Stage11.png` and `Ronova_Details_2048_Stage11.png`.
 - Final static checks: 630 UV faces, no missing/out-of-bounds UVs, zero UV overlaps, no ungrouped elements, no stale group references; embedded PNGs equal standalone PNGs.
 - Continue with true Blockbench inspection: front, rear, side and three-quarter views; look closely at sleeve seams, waist contour, pleats, chain connection, boot crosses and the new central back-hair lock. Do not add detail unless it improves the reference match.
+
+## Latest model corrections and caution
+- 106 cube elements; same six root Figura groups and pivots, external base movement/Punch not changed.
+- `HatLayer` removed; shallow `RNV_Hair_Crown_Cap` now only covers the crown, so the central face is not masked. Preserve the open face area; do not restore a solid shell.
+- Bow is asymmetric: right loop/right duplicate ornament removed, left loop and central knot retained, one left ribbon tail added with its own long UV islands.
+- Both black legwear shells now extend to the skirt hem; two independent 3D boot soles are added. Crosses remain raised 3D bars.
+- Chain rings moved forward to sit on the skirt surface; keep their UVs in the reserved hardware zone.
+- Main and details textures remain true 2048×2048 with standalone files and embedded data. Main UVs repacked after legwear/sole changes; crown and ribbon tail have dedicated detail UVs.
+- `previews/Stage11_Organic_3D_Render_Approx.png` is a programmatic blockout, not an actual Blockbench render. A real Blockbench/Figura visual review is still required.

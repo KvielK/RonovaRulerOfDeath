@@ -95,3 +95,10 @@ The outliner was cleaned after detecting stale child UUID references from remove
 - Added raised silver cross insignia on both boot fronts.
 - Kept 2×2048×2048 atlases; 630 face UVs checked, 0 overlaps and 0 out-of-bounds. Embedded/standalone texture files match exactly.
 - No animation clips added; external Figura movement/Punch remains unchanged. Visual Blockbench/game review still pending.
+
+## Stage 11 — latest reference-fit corrections
+- Replaced the solid 9×9×9 `HatLayer` shell with a thin crown cap so the head face is not covered; crown UVs moved to a dedicated hair area in the 2048 details atlas.
+- Removed mirrored right-side bow loop and ornament; added one long left ribbon tail with a dedicated elongated UV layout, matching the asymmetric accessory in the canonical reference.
+- Extended both black legwear shells from ankle to skirt hem and added separate 3D soles. Kept raised cross insignia as separate 3D elements.
+- Shifted the four chain rings toward the viewer so they sit on the skirt surface rather than being buried behind the cloth.
+- Repacked the main 2048 atlas for the revised legwear and soles; repainted both embedded/standalone maps at 2048×2048.

@@ -93,3 +93,13 @@ The outliner was cleaned after detecting stale child UUID references from remove
 - Two embedded and standalone textures remain 2048×2048. Texture names match their standalone PNG filenames.
 - Final static validation after the latest commit: 630 faces, 0 missing UVs, 0 out-of-bounds UVs, 0 UV overlaps, 0 ungrouped elements, 0 stale group references. Embedded textures byte-for-byte match the standalone PNGs.
 - No animation clips added; original Figura root UUIDs and pivots retained. Actual Blockbench and in-game visual review is still outstanding.
+
+
+## Latest continuation pass — legwear, open face and asymmetrical bow
+- Model now contains 106 cube elements across the same six Figura root groups; original group UUIDs/pivots and external movement hierarchy are unchanged.
+- Removed the solid `HatLayer` head shell that obscured the face and replaced it with a thin `RNV_Hair_Crown_Cap` top shell. The central face area below the bangs is now open.
+- Hair accessory corrected to the one-sided arrangement shown in `Ronovarefbest.png`: removed mirrored right bow loop and duplicate right ornament, kept left loop and central knot, added one long left ribbon tail with six dedicated UV islands.
+- Extended right/left black legwear shells from ankle to skirt hem; no exposed-skin band remains above the legwear. Added separate 3D soles to both boots. Raised silver cross bars remain separate 3D geometry.
+- Chain bars remain moved forward onto the skirt surface and their UVs remain in a dedicated hardware area of the details atlas.
+- Repacked main-shell UVs after the legwear/sole changes and moved the crown to its own islands in the details atlas. Both textures remain 2048×2048 and embedded with matching standalone PNG files.
+- A programmatic 3D blockout image is stored at `previews/Stage11_Organic_3D_Render_Approx.png`; it is an approximate cube projection, not a Blockbench or in-game render.

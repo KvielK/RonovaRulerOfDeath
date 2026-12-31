@@ -107,3 +107,13 @@ Current file is the 105-cube Stage11 model. The upper and lower sleeves are now 
 3. If any panel reads as a separate block, revise its thickness/angle and overlap instead of adding more decorative cubes.
 4. Check movement in Figura/Punch, preserving the external base movement hierarchy.
 5. Do not mark Stage11 final until it is visually inspected in Blockbench and in-game.
+
+## Latest corrections
+- The full-size head overlay `HatLayer` was removed because it masked the face. `RNV_Hair_Crown_Cap` replaces it as a shallow crown slab; bangs and side locks continue to frame the face while leaving the central face area visible.
+- Bow is now asymmetric per the reference: right loop and duplicate right ornament removed; left loop and central knot retained; a single long left ribbon tail was added with its own elongated UV islands.
+- Black legwear now runs from ankle to skirt hem on both legs. Two dedicated 3D boot soles sit under the feet. Raised silver cross insignia remain independent 3D bars.
+- Chain has been moved forward to the surface of the skirt, retaining its dedicated metal UV region.
+- Main atlas UVs were repacked for the altered legwear and soles; crown and ribbon tail have separate islands in the details atlas. Both textures stay 2048×2048.
+
+## Latest technical state
+106 cube elements across 6 preserved Figura roots; static UV validation was rerun after the crown was moved into the details atlas. Continue to inspect face visibility, legwear coverage, sleeve fit, waist transition, bow tail, chain seating and sole alignment in Blockbench. `previews/Stage11_Organic_3D_Render_Approx.png` is only a generated geometry blockout, not a true renderer capture.

@@ -54,3 +54,13 @@ Technical model and UV pass only. Actual Blockbench/Figura visual review remains
 ## Crown hair UV correction
 - Moved `RNV_Hair_Crown_Cap` off the old HatLayer main-atlas strip and assigned six separate, non-overlapping hair islands in the details atlas. This removed hidden overlaps with repacked body/leg UVs.
 - Repainted and re-embedded the detail atlas at 2048×2048. Main and detail textures remain separate and exact 2048×2048 maps.
+
+
+## Latest continuation state — face, bow, legwear and 3D shoe detail
+- Stage11 model now contains 106 cube elements in six preserved Figura root groups; root UUIDs and pivots remain unchanged.
+- Removed the full head `HatLayer` overlay that hid the face; replaced it with a shallow crown cap. The face is exposed below the bangs.
+- Hair ornament is one-sided as in `Ronovarefbest.png`: left bow loop and centre knot retained, right-side duplicate removed, one long left ribbon tail added with six dedicated UV faces.
+- Extended the two black legwear shells continuously from ankle to skirt hem; added separate 3D boot soles. Raised silver boot crosses remain separate geometry.
+- Four hollow chain rings have been shifted forward onto the front skirt surface. UVs remain reserved in the hardware region.
+- Repacked the main-shell UV atlas for updated legwear/soles and moved the crown into dedicated detail UVs. Both embedded texture atlases remain 2048×2048 with matching standalone PNGs.
+- `previews/Stage11_Organic_3D_Render_Approx.png` is a generated approximate projection only. It is not a real Blockbench/Figura render. Final visual inspection is still outstanding.
