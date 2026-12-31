@@ -22,3 +22,8 @@ Stage 8 adds a small set of recognizable finishing pieces from the approved Rono
 ## Verification still required
 
 Open `Ronova_Figura_Slim_Stage8.bbmodel` in Blockbench with Figura Format enabled. Inspect front, side, and rear, including the chain curve, skirt lining visibility, boot cross placement, and clearance through movement. Static UV and outliner validation does not replace visual verification.
+
+
+## Canonical reference source correction
+
+The principal reference is the exact repository image `Ronovaref.png` (the user confirmed its name on 2026-12-31). Earlier work incorrectly treated another generated artwork as the primary reference. For subsequent art passes, use the character views and texture layout in `Ronovaref.png` as the source of truth. Do not invent details that cannot be verified from the compact sheet; request a closer crop at a sensible milestone if necessary.
