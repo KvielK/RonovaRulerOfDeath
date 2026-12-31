@@ -42,3 +42,10 @@ Technical model and UV pass only. Actual Blockbench/Figura visual review remains
 - Retained the left loop and central knot, adding one longer left ribbon tail as a separate UV-mapped 3D piece.
 - The ribbon tail has its own six non-overlapping, long rectangular UV islands; it does not stretch a square bow texture.
 - Details atlas repainted at 2048×2048 and re-embedded after the new UV assignment.
+
+
+## Legwear and boot silhouette correction
+- Extended both black legwear shell cubes continuously from ankle to skirt hem, removing the exposed-skin band above the previous short pants overlay.
+- Added separate 3D boot sole bars beneath each foot; the silver crosses remain separate raised 3D overlays.
+- Rebuilt all main-shell UV islands for the changed geometry and repainted the main 2048×2048 texture. Right/left legs and pants layers now use dark charcoal legwear material rather than skin tones.
+- Six original Figura movement groups and pivots remain unchanged.
