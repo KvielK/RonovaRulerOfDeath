@@ -78,3 +78,10 @@ Technical model and UV pass only. Actual Blockbench/Figura visual review remains
 - `HatLayer` was replaced with a shallow crown cap, exposing the face below the bangs. Hair bow remains asymmetric and has one left ribbon tail with separate UVs.
 - Main and detail atlases are both 2048×2048; embedded PNG data exactly matches standalone PNG files. All 636 face UVs are assigned, in bounds and non-overlapping; six root groups, no stale references, no ungrouped cubes. All 24 chain face islands remain in the dedicated hardware area of the detail atlas.
 - The 3D preview file is an approximate programmatic cube projection, not a Blockbench or in-game render. Visual inspection in the actual Figura/Blockbench renderer remains outstanding.
+
+
+## Main material separation pass
+- Repainted the 2048 main atlas to distinguish the reference's near-black garment, burgundy skirt lining, silver piping/collar edges, ruby belt insert, dark legwear and pale skin.
+- Central bodice now has restrained crimson lace detail; side panels have separate seam shading. Sleeves/cuffs and skirt edge panels have distinct dark textile trims.
+- The update is based on visible details from `Ronovarefbest.png`; no new motifs or costume parts were invented.
+- Both production atlases remain 2048×2048 and embedded/standalone copies are kept in sync.
