@@ -1,0 +1,30 @@
+# Ronova Figura Slim — история этапов
+
+Документы отдельных этапов остаются исходными техническими записями. Ссылки ниже ведут на README соответствующих этапов в этой ветке.
+
+| Этап | Запись |
+|---|---|
+| Stage 1 | [FIGURA_SLIM_STAGE1_README.md](FIGURA_SLIM_STAGE1_README.md) |
+| Stage 2 | [FIGURA_SLIM_STAGE2_README.md](FIGURA_SLIM_STAGE2_README.md) |
+| Stage 3 | [FIGURA_SLIM_STAGE3_README.md](FIGURA_SLIM_STAGE3_README.md) |
+| Stage 4 | [FIGURA_SLIM_STAGE4_README.md](FIGURA_SLIM_STAGE4_README.md) |
+| Stage 5 | [FIGURA_SLIM_STAGE5_README.md](FIGURA_SLIM_STAGE5_README.md) |
+| Stage 6 | [FIGURA_SLIM_STAGE6_README.md](FIGURA_SLIM_STAGE6_README.md) |
+| Stage 7 | [FIGURA_SLIM_STAGE7_README.md](FIGURA_SLIM_STAGE7_README.md) |
+| Stage 8 | [FIGURA_SLIM_STAGE8_README.md](FIGURA_SLIM_STAGE8_README.md) |
+| Stage 9 | [FIGURA_SLIM_STAGE9_README.md](FIGURA_SLIM_STAGE9_README.md) |
+| Stage 10 | [FIGURA_SLIM_STAGE10_README.md](FIGURA_SLIM_STAGE10_README.md) |
+
+## Важная техническая история UV
+Stage 9 README прямо фиксирует восстановление UV-координат 12 базовых Figura Slim кубов из `Alice_Ronova.bbmodel`. Stage 10 унаследовал эту основу и оставил две встроенные текстуры 2048×2048 без изменений. Это объясняет замечание пользователя о повторном использовании Alice UV. Это историческая запись, а не рекомендуемая основа для следующих работ.
+
+## Stage 10 — фактическая контрольная точка
+- В README Stage 10 указаны Figura Format 4.10 и 74 кубических элемента.
+- Указаны сохранение UUID элементов, шести корневых групп, pivots, порядка детей и членства в группах.
+- В README указаны две встроенные текстуры 2048×2048, оставленные без изменений относительно Stage 9.
+- Статические проверки JSON, размеров кубов, UV-границ и texture slots описаны как пройденные.
+- README отдельно предупреждает, что визуальная проверка в Blockbench не была завершена.
+- После открытия Stage 10 пользователь сообщил, что переходы выглядят как сборка из блоков, и отверг повторное использование Alice UV и низкую фактическую детализацию.
+
+## Статус следующего этапа
+Stage 11 ещё не реализован. Его задача — исправить цельность человеческой формы и построить независимую UV/texture основу 2048×2048. См. [NEXT_STAGE.md](NEXT_STAGE.md).
