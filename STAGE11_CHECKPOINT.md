@@ -19,3 +19,10 @@ Technical model and UV pass only. Actual Blockbench/Figura visual review remains
 - Added raised silver cross insignia to both boot fronts. The 3D cross bars intentionally reuse the same silver-metal material islands as the chain bars.
 - Tightened the four chain ring centres so adjacent hollow rectangular links touch and read as one draped chain.
 - Standardized embedded texture names to match the Stage11 PNG filenames.
+
+
+## Additional back-hair and footwear details
+- Added a centre back-hair lock between the two inner rear locks so the rear curtain has no open centre gap. It shares the adjacent hair material UVs intentionally.
+- Added raised silver cross insignia to both boot fronts. Each 3D cross is assembled from separate vertical/horizontal bars and uses the same silver-material UV islands as the chain bars.
+- Four chain rings were tightened along the skirt edge so adjacent hollow links physically meet.
+- Detail atlas repainted at 2048×2048 and embedded; texture names now match the Stage11 PNG filenames.
