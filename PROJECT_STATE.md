@@ -158,7 +158,7 @@ The outliner was cleaned after detecting stale child UUID references from remove
 
 ## Stage 13 — continuous skirt foundation mesh (2026-12-31)
 - Isolated work on `ronova-figura-stage13-work`; Stage12 remains available unchanged on `ronova-figura-stage12-work`.
-- Model: `Ronova_Figura_Slim_Stage13.bbmodel` (95 elements total: 94 cubes + 2 meshes).
+- Model: `Ronova_Figura_Slim_Stage13.bbmodel` (95 elements total: 93 cubes + 2 meshes).
 - Added `RNV_Skirt_Foundation_Mesh` under the original `Body` root. Topology: 20 profile rings × 32 circumferential segments = **640 shared vertices, 608 quad faces**.
 - The mesh is a continuous underlayer below the existing layered skirt; all prior skirt panels, pleats, tiers, lining, hem bands, chain and silver details remain present.
 - Added a fourth independent native-size texture `Ronova_Skirt_Foundation_2048_Stage13.png`, **2048×2048**, indexed pixel-art PNG. It uses its own UV region (x 128–1920, y 220–1920) and texture slot 3; it is not an upscale.
