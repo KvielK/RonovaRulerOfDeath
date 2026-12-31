@@ -29,3 +29,12 @@ The user rejected the Magnific main atlas after viewing it in Magnific: it does 
 - The old `Ronovaref.png` is only 192×96 px and is deprecated. Do not use it for future generation.
 - The new image is a composite character/reference sheet: large character views to the right and detail/panel regions to the left. Crop relevant regions for precise Magnific generations; do not reinterpret the whole collage freely.
 - The source now provides far more useful fidelity for silhouette, hair, face and clothes. It does not replace the need for a new model-specific UV layout.
+
+
+## Latest Stage 11 work
+- Read `STAGE11_REFERENCE_BREAKDOWN.md` first. It contains the feature-by-feature description of the new source and the audit of the old model.
+- `Ronovarefbest.png` (1774×887) is the only authoritative visual source. `Ronovaref.png` and the rejected previous Magnific outputs are obsolete.
+- Magnific character library contains `Ronova` based on the new reference and crops. Use this library asset for any future generation only if generation is actually necessary; don't invent details.
+- Stage10 audit found 74 cubes, six root groups, no embedded animations, two 2048 textures. However the Head UV is still a 64×64-style layout scaled into the 2048 texture; all old UV coordinates are rejected.
+- Remove unsupported horn geometry, consolidate the upper garment into a coherent bodice, close the shoulder seam, preserve six root groups/pivots and external Figura/Punch movement.
+- Do not output Stage11 until its UV is rebuilt independently and its 2048 textures contain genuine detail; do not upscale the rejected old maps.

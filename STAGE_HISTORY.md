@@ -46,3 +46,12 @@ The user reviewed the main body/clothing draft (`1lEkx6mr4r`) and found that it 
 - The previous `Ronovaref.png` was only 192×96 px and is deprecated as the primary visual source.
 - `Ronovarefbest.png` is a composite sheet containing larger character views and detail/panel sections, making it substantially more useful for accurate shape, hairstyle, face and costume reconstruction.
 - All new generation and modeling should follow `Ronovarefbest.png`, not the old file. The rejected Magnific 1K drafts remain rejected and should not be recycled as source artwork.
+
+
+## Stage 11 — new reference and model audit
+- Registered the new high-resolution reference `Ronovarefbest.png` as the sole art source and saved a reusable Magnific character asset `Ronova`.
+- Inspected the Stage10 `.bbmodel`: 74 cubes, six original root groups, no embedded animations, two embedded 2048×2048 textures.
+- Discovered that the Stage10 head UV still uses a 64×64-style layout scaled inside the 2048 canvas. The resolution alone did not provide true 2048 detail.
+- Identified six unsupported horn cubes and four separated upper-garment cup cubes as geometry that must be corrected against the new reference.
+- Identified a 0.15-unit sleeve-to-torso gap at the shoulders; adjust the fit without changing movement pivots.
+- No Stage11 geometry or final texture has been approved yet; all edits must be made only after the new UV strategy is ready.

@@ -62,3 +62,7 @@ The user opened the main Magnific result and judged it not to match the referenc
 - The new sheet includes large character views and separate detail/panel regions. For Magnific, use a selected crop of the relevant original region as the reference when generating hair, face, clothing or accessory materials. Do not ask the model to reinterpret the entire sheet as a new costume.
 - Distinguish intentional voxel/pixel-art rendering from actual low-resolution source quality. Preserve the blocky Minecraft Figura style without introducing generic fantasy details.
 - The new source improves visual fidelity substantially, but final production texture work still requires a custom independent UV layout and manual mapping. Do not call the composite image itself a UV atlas unless verified against the `.bbmodel` UV coordinates.
+
+
+## Exact reference breakdown and Stage10 audit
+Read `STAGE11_REFERENCE_BREAKDOWN.md` before making geometry or texture changes. The new source shows no horns; Stage10 has six `RNV_Horn_*` cubes to remove. Stage10's four separate `RNV_Corset_Cup_*` pieces should be consolidated into one continuous fully clothed bodice surface. Correct the small shoulder gap by fitting sleeve layers into the torso upper shell without altering arm pivots. Most importantly, discard all previous UV coordinates: Stage10's 2048 canvas still contains a 64×64-style head UV layout and earlier inherited mapping. Build a completely new layout and genuine 2048 detail.

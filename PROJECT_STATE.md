@@ -47,3 +47,7 @@ The user reviewed the main atlas (`1lEkx6mr4r`) and said it does not match the c
 - The previous `Ronovaref.png` is **192×96 px** and is deprecated as the primary reference. Do not use it for further generation when `Ronovarefbest.png` is available.
 - The new reference is a composite character sheet: detailed character views on the right and separate visual/detail panels on the left. Use the character views for silhouette, face, hair and costume; use the left panels to inspect specific clothing/material details. Crop regions for focused generation rather than feeding the whole collage indiscriminately when detail fidelity matters.
 - The new reference is about **85× the pixel count** of the old image. It is a strong source for character identity and visible costume construction, but its 1774×887 composite format does not itself supply an exact 2048×2048 model UV map or prove that every micro-detail can be recovered.
+
+
+## Stage 11 reference and geometry audit
+The canonical reference has been replaced by `Ronovarefbest.png` (1774×887). A detailed feature breakdown is in `STAGE11_REFERENCE_BREAKDOWN.md`. The reference is also registered in Magnific's library as the reusable character asset `Ronova`. Stage 10's current 2048 textures must not be retained as production UV: its head uses a 64×64-style UV layout scaled into a 2048 canvas, and the rest of its atlas inherits the same rejected old mapping. The new UV must be authored from zero.
