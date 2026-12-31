@@ -128,3 +128,14 @@ The outliner was cleaned after detecting stale child UUID references from remove
 - Hardware UV stays in the reserved lower-right region; chain remains on the left-front skirt and in front of the skirt surface. Crown cap and asymmetric ribbon tail use dedicated detail islands.
 - No Alice UV or rejected Magnific experiments were reused. Both embedded texture data and separate PNGs are kept synchronized.
 - The current model remains cube-based Figura geometry; no unsupported mesh primitives were introduced. True visual smoothing beyond overlapping, fitted and angled cube forms requires inspection in the Figura/Blockbench renderer before further geometry edits.
+
+
+## Stage 12 — replacement of torso cubes with smooth Figura mesh
+- Created new branch `ronova-figura-stage12-work`; Stage 11 remains untouched.
+- Replaced the cuboid body base, six torso profiles, four side contour pieces and two large bodice base shells with one smooth-shaded mesh in the original Body group.
+- Current mesh: `RNV_Torso_Smooth_Mesh`, 24 angular segments × 37 interpolated profile rings = 888 shared vertices and 864 quad faces.
+- Mesh profile preserves the broad upper torso/chest, narrower waist, and gradual hip flare with a smooth silhouette. Decorative corset panels, piping, collar and belt remain as separate layers.
+- Repacked main UVs including the mesh faces, retained a separate 2048 detail map and dedicated 2048 face map. Hair paint was softened and darkened from the earlier white barcode-like bands to broad silver-lilac locks.
+- Latest model has 94 elements (93 cubes + 1 mesh), 1,422 face UV surfaces, 3 textures all 2048×2048.
+- GitHub read-back validation: 0 missing/out-of-bounds/overlapping UVs, 0 invalid texture slots or cube dimensions, 0 malformed mesh faces, 0 hierarchy errors or ungrouped elements; all 96 chain face UVs remain in the dedicated hardware strip; all 3 embedded PNGs match the standalone images exactly.
+- Original six Figura root group UUIDs and pivots preserved; no arm/leg pivots or animation clips changed. Actual Blockbench/Figura game inspection remains outstanding.

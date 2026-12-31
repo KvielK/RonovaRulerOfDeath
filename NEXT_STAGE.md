@@ -147,3 +147,17 @@ Do not label Stage 11 final before the genuine Blockbench and in-game checks.
 - Hardware UV stays in the reserved lower-right region; chain remains on the left-front skirt and in front of the skirt surface. Crown cap and asymmetric ribbon tail use dedicated detail islands.
 - No Alice UV or rejected Magnific experiments were reused. Both embedded texture data and separate PNGs are kept synchronized.
 - The current model remains cube-based Figura geometry; no unsupported mesh primitives were introduced. True visual smoothing beyond overlapping, fitted and angled cube forms requires inspection in the Figura/Blockbench renderer before further geometry edits.
+
+
+## Stage 12 — smooth torso is now the active version
+Open and continue from `Ronova_Figura_Slim_Stage12.bbmodel` in `ronova-figura-stage12-work`, not the Stage11 cube torso. The main body is now a single `RNV_Torso_Smooth_Mesh` with 888 shared vertices and 864 quad faces, 24 radial segments and 37 interpolated profile rings, set to smooth shading. The mesh replaces the old Body base cube, six torso profile cubes, four side contour cubes and two rectangular bodice base shells. Decorative outfit pieces remain overlaid and the six original root groups/pivots remain intact.
+
+Three 2048×2048 atlases are embedded and kept separately: main, details/hardware/hair, and face. Main density 28 px/unit; detail density 44; chain region 22. Face front map occupies 1152×1152. Hair has been repainted with muted silver-lilac and fewer broad irregular highlights.
+
+### Required next validation
+1. Open the **latest** `.bbmodel` in Blockbench with Figura Format. Confirm `RNV_Torso_Smooth_Mesh` imports and renders with smooth normals.
+2. Inspect front/three-quarter, side, rear and top. Check the neck/collar seam, shoulders under sleeves, waist taper, hip transition, and overlap with skirt.
+3. Check face/eye position, hair strand direction and asymmetrical bow from three-quarter and rear views.
+4. Check chain drape and skirt cross; do not move chain UVs into skirt material.
+5. Export to Figura and test idle/walk/punch in-game. Root UUIDs/pivots and external movement should remain unchanged.
+6. Only after these real checks, refine the next whole visual section. Avoid isolated micro-updates.

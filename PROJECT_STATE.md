@@ -131,3 +131,16 @@ The outliner was cleaned after detecting stale child UUID references from remove
 - Hardware UV stays in the reserved lower-right region; chain remains on the left-front skirt and in front of the skirt surface. Crown cap and asymmetric ribbon tail use dedicated detail islands.
 - No Alice UV or rejected Magnific experiments were reused. Both embedded texture data and separate PNGs are kept synchronized.
 - The current model remains cube-based Figura geometry; no unsupported mesh primitives were introduced. True visual smoothing beyond overlapping, fitted and angled cube forms requires inspection in the Figura/Blockbench renderer before further geometry edits.
+
+
+## Stage 12 smooth-body checkpoint (authoritative current state)
+- Active branch: `ronova-figura-stage12-work`. Stage 11 remains unchanged as the rollback checkpoint.
+- Active model: `Ronova_Figura_Slim_Stage12.bbmodel`.
+- The cube torso stack was replaced by one Figura `type: mesh` element `RNV_Torso_Smooth_Mesh`, with `shading: smooth`, 888 shared vertices and 864 quad faces. The mesh has 24 angular segments and 37 Catmull–Rom interpolated profile rings.
+- This removes the `Body` base cube, six `RNV_Torso_Profile_*` cubes, four `RNV_Torso_Contour_*` cubes, and two large rectangular `RNV_Bodice_Base_*` shells. The decorative corset panels, lapels, collar, belt, sleeves, skirt and accessories remain separate details.
+- The smooth mesh is a child of the original `Body` group. All six root group UUIDs and pivots remain unchanged; arms and legs pivots untouched; no animation clips added or changed. External Figura movement and Punch setup are not edited.
+- Current model has 94 elements: 93 cubes plus one smooth torso mesh; 1,422 cube/mesh face UV surfaces.
+- Three independent textures remain 2048×2048: main body/mesh/clothing, detail hair/hardware and dedicated face atlas. Latest main density 28 px/model-unit, details 44, chain 22; face front island 1152×1152.
+- Hair texture was revised to muted silver-lilac with fewer, broader irregular highlights. The latest standalone PNGs and model-embedded image data URIs match byte-for-byte.
+- Static read-back checks from GitHub: 0 missing UVs, 0 out-of-bounds UVs, 0 overlapping islands, 0 invalid texture slots, 0 invalid cube dimensions, 0 malformed mesh faces, 0 bad hierarchy references, 0 ungrouped elements; all 96 chain faces remain in dedicated detail region; six root UUIDs/pivots unchanged.
+- Visual approval in target Blockbench/Figura and in-game movement test are still outstanding. Do not call the stage final until the actual runtime is checked.
