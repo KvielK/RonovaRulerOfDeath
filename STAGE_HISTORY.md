@@ -110,3 +110,13 @@ The outliner was cleaned after detecting stale child UUID references from remove
 - `HatLayer` was replaced with a shallow crown cap, exposing the face below the bangs. Hair bow remains asymmetric and has one left ribbon tail with separate UVs.
 - Main and detail atlases are both 2048×2048; embedded PNG data exactly matches standalone PNG files. All 636 face UVs are assigned, in bounds and non-overlapping; six root groups, no stale references, no ungrouped cubes. All 24 chain face islands remain in the dedicated hardware area of the detail atlas.
 - The 3D preview file is an approximate programmatic cube projection, not a Blockbench or in-game render. Visual inspection in the actual Figura/Blockbench renderer remains outstanding.
+
+
+## Stage 11 — continuous bodice and asymmetrical hair pass
+- Added continuous upper and lower bodice base shells behind the existing lapels, side panels and center panel, closing gaps that previously exposed the body base.
+- The torso base remains dark charcoal under clothing surfaces.
+- Reduced the crown cap thickness/extent and reshaped the fringe to be asymmetric: longer left sweep and shorter right section with an adjusted center lock.
+- Broadened the four skirt pleat panels to form cloth folds rather than narrow red bars.
+- Rebuilt both 2048×2048 atlases. Current model has 108 cubes and 648 faces; main atlas 348 islands at 20 px/unit, detail atlas 204 non-chain islands at 24 px/unit and 96 chain islands at 22 px/unit in a dedicated bottom strip.
+- Latest read-back validation: 0 missing UVs, 0 out-of-bounds UVs, 0 intersections, 0 wrong texture slots, 0 invalid cube dimensions, no stale hierarchy references, no ungrouped elements. Six root UUIDs/pivots preserved. Embedded and standalone textures match exactly.
+- Existing approximate preview images are from an earlier 106-cube state and are not current. Actual Blockbench and Figura game validation remains outstanding.

@@ -125,3 +125,18 @@ Current file is the 105-cube Stage11 model. The upper and lower sleeves are now 
 - `HatLayer` was replaced with a shallow crown cap, exposing the face below the bangs. Hair bow remains asymmetric and has one left ribbon tail with separate UVs.
 - Main and detail atlases are both 2048×2048; embedded PNG data exactly matches standalone PNG files. All 636 face UVs are assigned, in bounds and non-overlapping; six root groups, no stale references, no ungrouped cubes. All 24 chain face islands remain in the dedicated hardware area of the detail atlas.
 - The 3D preview file is an approximate programmatic cube projection, not a Blockbench or in-game render. Visual inspection in the actual Figura/Blockbench renderer remains outstanding.
+
+
+## Stage 11 latest update — continuous clothing and hair pass
+The current version is `Ronova_Figura_Slim_Stage11.bbmodel`, 108 cubes / 648 faces. Two continuous bodice base panels now close the gaps behind the center and side panels. The body base is clothed in charcoal rather than pale skin. The crown cap is thinner/smaller, the fringe is asymmetric (longer left sweep and shorter right side), and four skirt pleats are broader.
+
+Two independent 2048×2048 atlases were rebuilt and embedded. Main: 348 islands at 20 px/unit. Details: 204 non-chain islands at 24 px/unit and 96 chain face islands at 22 px/unit, with chain isolated in a lower reserved strip. Static validation confirms no UV overlaps, missing assignments, out-of-bounds faces, wrong texture slots, invalid cube dimensions, stale group child references or ungrouped elements. All six Figura root UUIDs and pivots are preserved.
+
+### Still pending before final
+1. Open the **latest** `.bbmodel` in Blockbench with Figura Format and inspect front/three-quarter, side, rear and top views. The existing PNGs in `previews/` are older approximate renders, not current validation.
+2. Check the continuity of the new upper and lower bodice panels from side and rear views. Ensure no visible seams, floating edges or body colour leaks.
+3. Check left-swept bangs and crown volume from three-quarter and side views, and ensure the asymmetric bow stays on the correct side.
+4. Check skirt pleat overlap, chain drape, cuffs, elbow transition, boot soles and crosses.
+5. Export to Figura and test idle/walk/punch in-game. The external movement system and Punch must remain untouched.
+
+Do not label Stage 11 final before the genuine Blockbench and in-game checks.

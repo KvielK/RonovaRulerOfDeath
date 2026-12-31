@@ -112,3 +112,14 @@ The outliner was cleaned after detecting stale child UUID references from remove
 - `HatLayer` was replaced with a shallow crown cap, exposing the face below the bangs. Hair bow remains asymmetric and has one left ribbon tail with separate UVs.
 - Main and detail atlases are both 2048×2048; embedded PNG data exactly matches standalone PNG files. All 636 face UVs are assigned, in bounds and non-overlapping; six root groups, no stale references, no ungrouped cubes. All 24 chain face islands remain in the dedicated hardware area of the detail atlas.
 - The 3D preview file is an approximate programmatic cube projection, not a Blockbench or in-game render. Visual inspection in the actual Figura/Blockbench renderer remains outstanding.
+
+
+## Latest continuation — continuous bodice, asymmetrical hair and 2048 repaint
+- Current Stage 11 file contains **108 cubes / 648 face UVs** across the original six root Figura groups. Their UUIDs and pivots match Stage 10.
+- Added `RNV_Bodice_Base_Front` and `RNV_Bodice_Base_Waist` as continuous black garment under-panels. They close the gaps between the center/side bodice details and prevent pale body material showing through the upper outfit.
+- Hair: reduced the broad top cap, reshaped the fringe asymmetrically (longer left sweep, shorter right side), and adjusted the center lock. The one-sided burgundy bow and long left ribbon remain.
+- Skirt: broadened four pleat panels so they read as layered cloth folds instead of narrow red rods.
+- Repainted and re-embedded two true 2048×2048 maps. Main atlas has 348 face islands at 20 px/model unit; detail atlas has 300 face islands (204 non-chain at 24 px/unit plus 96 chain faces at 22 px/unit). The chain faces are isolated in the lower detail strip.
+- Latest static checks from GitHub source: 648 faces, 0 missing UV, 0 invalid bounds, 0 overlaps, 0 invalid texture slots, 0 invalid cube dimensions, 0 stale group references, 0 ungrouped elements. All 96 chain face UVs are in their dedicated region. Embedded PNGs exactly match standalone files.
+- The 1K Magnific texture-sheet study is reference guidance only; production remains the two 2048 maps. The previous generated drafts are still rejected.
+- The preview images in `previews/` predate this latest 108-cube pass and must not be used as evidence of its current appearance. No actual Blockbench-rendered approval has been performed yet.

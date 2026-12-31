@@ -90,3 +90,13 @@ The outliner was cleaned after detecting stale child UUID references from remove
 - `HatLayer` was replaced with a shallow crown cap, exposing the face below the bangs. Hair bow remains asymmetric and has one left ribbon tail with separate UVs.
 - Main and detail atlases are both 2048×2048; embedded PNG data exactly matches standalone PNG files. All 636 face UVs are assigned, in bounds and non-overlapping; six root groups, no stale references, no ungrouped cubes. All 24 chain face islands remain in the dedicated hardware area of the detail atlas.
 - The 3D preview file is an approximate programmatic cube projection, not a Blockbench or in-game render. Visual inspection in the actual Figura/Blockbench renderer remains outstanding.
+
+
+## Latest Stage 11 state (use this as the real current version)
+- `Ronova_Figura_Slim_Stage11.bbmodel` is **108 cubes / 648 faces**, not the earlier 106/630 checkpoint.
+- Added two body-group panels: `RNV_Bodice_Base_Front` and `RNV_Bodice_Base_Waist`; these provide continuous cloth coverage under the center/side panels and prevent exposed base-body colour.
+- `Body` base material is charcoal cloth. Hair crown cap is smaller/thinner and fringe is asymmetric: longer left sweep, shorter right side, adjusted center lock. Four skirt pleats are widened.
+- Main texture: 2048×2048, 348 UV islands at 20 px/unit. Detail texture: 2048×2048, 204 non-chain islands at 24 px/unit plus 96 chain faces at 22 px/unit in a reserved strip at the bottom.
+- Static checks from a fresh GitHub read: 648 faces; 0 missing/bad UVs, 0 overlaps, 0 invalid texture slots, 0 invalid cube dimensions, 0 bad hierarchy references, 0 ungrouped elements. All 96 chain UV faces in their dedicated area. Both embedded texture data URIs match the standalone PNG contents byte-for-byte.
+- Six original Figura root group UUIDs and pivots are intact. No animation clips added; external base movement and Punch untouched.
+- Do not use the older previews as current: `previews/Stage11_*` are from an earlier approximate state. A real Blockbench render and in-game Figura test have not been performed yet.

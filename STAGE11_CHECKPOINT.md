@@ -85,3 +85,12 @@ Technical model and UV pass only. Actual Blockbench/Figura visual review remains
 - Central bodice now has restrained crimson lace detail; side panels have separate seam shading. Sleeves/cuffs and skirt edge panels have distinct dark textile trims.
 - The update is based on visible details from `Ronovarefbest.png`; no new motifs or costume parts were invented.
 - Both production atlases remain 2048×2048 and embedded/standalone copies are kept in sync.
+
+
+## Current authoritative checkpoint — 108-cube build
+- Model: `Ronova_Figura_Slim_Stage11.bbmodel`, 108 cubes, 648 faces, six original root groups / UUIDs / pivots preserved.
+- Continuous outfit coverage added via `RNV_Bodice_Base_Front` and `RNV_Bodice_Base_Waist`; under-body material is dark charcoal rather than pale skin.
+- Smaller/thinner top hair cap; longer asymmetric left fringe and shorter right bang; center lock adjusted. Four skirt pleats widened.
+- Two embedded and standalone 2048×2048 maps: main 348 faces at 20 px/unit; detail 204 non-chain faces at 24 px/unit plus 96 chain faces at 22 px/unit in a dedicated bottom strip.
+- Verified from repository read-back: missing UV 0; invalid bounds 0; overlapping UV pairs 0; incorrect texture slots 0; invalid cube dimensions 0; invalid group child references 0; ungrouped elements 0; chain faces outside reserved strip 0; embedded PNG equality [true,true].
+- Actual Blockbench/Figura rendered inspection is still pending. The current `previews/Stage11_*` files are older approximate previews and must not be treated as the latest geometry.
