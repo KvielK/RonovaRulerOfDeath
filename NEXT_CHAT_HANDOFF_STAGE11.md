@@ -12,3 +12,10 @@
 8. Пользователь предпочитает крупные визуально законченные этапы, а не серию мелких файлов.
 
 Сначала проверь текущую ветку и файлы, затем продолжай Stage 11 по `NEXT_STAGE.md`. Не делай коммит в `main` и не перезаписывай Stage 10.
+
+## Magnific texture exploration already completed
+- `Ronovaref.png` has been imported into Magnific Personal.
+- Two visual drafts are stored in `texture_drafts/stage11/`: main body/clothing and accessory overlays.
+- They are each 1024×1024, not mapped to UV, and explicitly not accepted as production textures. The main atlas needs rework; the accessory atlas may over-invent decorative shapes.
+- Magnific Free cannot create 2K or upscale on this account. Do not pretend an interpolated 1K image is true 2K detail.
+- Use these drafts only as a palette/material direction after the new independent UV layout is designed. Do not use Alice UV under any circumstances.

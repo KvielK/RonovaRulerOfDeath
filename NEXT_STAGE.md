@@ -45,3 +45,9 @@
 
 ## Условие приёмки
 Пользователь должен увидеть цельного, узнаваемого персонажа с естественными переходами формы и действительно детализированной собственной текстурой 2048×2048. Формально корректный JSON или большое число кубов сами по себе не означают, что Stage 11 готов.
+
+## Existing Magnific drafts
+- Review `texture_drafts/stage11/main_body_clothing_atlas_1k.jpg` and `texture_drafts/stage11/accessory_overlays_atlas_1k.jpg` as visual exploration only.
+- These are 1024×1024 and not UV-aligned; do not apply directly to the model.
+- Main draft's body/clothing panels need cleanup and selection; addon atlas is overly ornate and may invent details. Preserve only motifs supported by `Ronovaref.png`.
+- Production texture creation remains blocked on designing the new independent UV layout and access to true 2K output. Do not upscale the 1K drafts and claim compliance.

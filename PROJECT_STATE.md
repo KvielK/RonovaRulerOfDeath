@@ -29,3 +29,10 @@ Stage 10 сохранён как техническая контрольная �
 
 ## Правило приоритета
 Замечания пользователя в этом файле имеют приоритет над устаревшими описаниями Stage 1–10. Старые README описывают историю, а не разрешение повторять отвергнутые решения.
+
+## Magnific texture exploration (2026-12-31)
+- `Ronovaref.png` was imported into Magnific Personal as the visual design reference.
+- Two zero-credit exploratory images were generated and committed under `texture_drafts/stage11/`: `main_body_clothing_atlas_1k.jpg` and `accessory_overlays_atlas_1k.jpg`.
+- Both are 1024×1024 drafts, not final 2048×2048 production textures, and neither is mapped to the model's UVs.
+- Main draft needs cleanup and validation; accessory draft contains ornamental motifs that may not belong to the canonical reference.
+- Magnific Free currently blocks 2K generation and its upscaler. Do not use external upscaling as a fake substitute for real 2K detail. Revisit when the working UV layout exists and 2K capability is available.

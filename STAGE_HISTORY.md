@@ -28,3 +28,10 @@ Stage 9 README прямо фиксирует восстановление UV-к�
 
 ## Статус следующего этапа
 Stage 11 ещё не реализован. Его задача — исправить цельность человеческой формы и построить независимую UV/texture основу 2048×2048. См. [NEXT_STAGE.md](NEXT_STAGE.md).
+
+## Stage 11 preparation — Magnific texture exploration (not accepted as production)
+- Imported `Ronovaref.png` into Magnific Personal and generated two free 1024×1024 drafts.
+- Saved in `texture_drafts/stage11/` with an explanatory README.
+- Main body/clothing concept has imperfect panels and needs substantial cleanup; accessory concept is too ornate and may contain unreferenced motifs.
+- Neither image uses the model's UV map. They are not import-ready and are not the final requested 2048×2048 textures.
+- Magnific Free currently allows Auto 1K generation only; 2K generation and Magnific upscale are plan-gated.
