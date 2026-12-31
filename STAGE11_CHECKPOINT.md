@@ -36,3 +36,9 @@ Technical model and UV pass only. Actual Blockbench/Figura visual review remains
 - Main and details atlases remain 2048×2048 and embedded texture names match the standalone PNGs.
 - Latest validation: 630 faces, 0 missing UV, 0 out-of-bounds, 0 overlapping UV pairs, 0 ungrouped elements and 0 stale group references. Embedded PNG contents match their standalone files exactly.
 - No animation clips changed or added. Actual Blockbench and in-game visual checks remain mandatory.
+
+## Asymmetric hair accessory correction
+- Removed the mirrored right hair-bow loop and right-side duplicate ornament to match the one-sided accessory visible in `Ronovarefbest.png`.
+- Retained the left loop and central knot, adding one longer left ribbon tail as a separate UV-mapped 3D piece.
+- The ribbon tail has its own six non-overlapping, long rectangular UV islands; it does not stretch a square bow texture.
+- Details atlas repainted at 2048×2048 and re-embedded after the new UV assignment.
