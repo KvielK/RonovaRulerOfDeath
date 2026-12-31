@@ -1,5 +1,9 @@
 # Ronova Figura — Stage 10 continuation handoff
 
+## Stage 10 content commit
+- Initial Stage 10 model + documentation commit: `df2a658e8f49d991ccbf311dca31d5169316be2d`.
+- Follow-up commit aligns the internal Blockbench project metadata with Stage 10 and records this commit in the handoff.
+
 ## Current checkpoint
 - Repository: https://github.com/KvielK/RonovaRulerOfDeath
 - Active branch: `ronova-figura-stage10-silhouette-fit`
