@@ -26,3 +26,13 @@ Technical model and UV pass only. Actual Blockbench/Figura visual review remains
 - Added raised silver cross insignia to both boot fronts. Each 3D cross is assembled from separate vertical/horizontal bars and uses the same silver-material UV islands as the chain bars.
 - Four chain rings were tightened along the skirt edge so adjacent hollow links physically meet.
 - Detail atlas repainted at 2048×2048 and embedded; texture names now match the Stage11 PNG filenames.
+
+
+## Latest verified geometry checkpoint
+- Stage11 model contains **105 Figura cube elements** and six preserved root groups/pivots.
+- Upper/lower sleeve shells are individually shaped. Bodice has a centre and two side panels. Torso contour bevels follow the narrowed waist profile. Four skirt pleat panels and two hem bands add dimensional cloth layering.
+- Rear hair curtain now has two inner locks plus a central lock; a separate central bang lock overlaps the fringe.
+- Buckle is a five-part metal frame and centre pin. Chain consists of four hollow rectangular rings assembled from 16 individual bars. The rings have been moved closer to create a continuous drape. Both boots have raised silver cross insignia, each assembled from horizontal/vertical bars.
+- Main and details atlases remain 2048×2048 and embedded texture names match the standalone PNGs.
+- Latest validation: 630 faces, 0 missing UV, 0 out-of-bounds, 0 overlapping UV pairs, 0 ungrouped elements and 0 stale group references. Embedded PNG contents match their standalone files exactly.
+- No animation clips changed or added. Actual Blockbench and in-game visual checks remain mandatory.

@@ -64,3 +64,12 @@ The user rejected the Magnific main atlas after viewing it in Magnific: it does 
 
 ## Final structural check
 The outliner was cleaned after detecting stale child UUID references from removed Stage10 shells. Latest verification confirms: every group child points to a live element, every element belongs to a root group, 6 original group UUIDs/pivots remain, 68 cubes / 408 faces, 0 missing or out-of-bounds UVs, 0 overlapping UV pairs, all 24 chain faces remain in the dedicated hardware UV strip, and embedded texture PNGs byte-for-byte match the standalone 2048 PNGs. This remains a technical checkpoint, not a Blockbench-render-approved final.
+
+## Latest saved Stage11 state
+- Model: `Ronova_Figura_Slim_Stage11.bbmodel`, currently 105 cube elements.
+- Six original root groups and their pivots preserved; no animation clips added or changed.
+- New geometry: separate upper/lower sleeves; narrow torso contour bevels; centre and side bodice panels; four raised skirt pleats; front/rear hem bands; split rear hair with two inner locks and a centre lock; central bang lock; five-part buckle frame; four hollow chain rings built from 16 bars; raised silver cross insignia on both boot fronts.
+- Chain links were tightened so adjacent rings meet. Keep the chain in the left-front skirt location from `Ronovarefbest.png`.
+- Two 2048×2048 atlases embedded and stored as `Ronova_Main_Shell_2048_Stage11.png` and `Ronova_Details_2048_Stage11.png`.
+- Final static checks: 630 UV faces, no missing/out-of-bounds UVs, zero UV overlaps, no ungrouped elements, no stale group references; embedded PNGs equal standalone PNGs.
+- Continue with true Blockbench inspection: front, rear, side and three-quarter views; look closely at sleeve seams, waist contour, pleats, chain connection, boot crosses and the new central back-hair lock. Do not add detail unless it improves the reference match.

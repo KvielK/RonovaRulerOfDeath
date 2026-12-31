@@ -84,3 +84,14 @@ The user reviewed the main body/clothing draft (`1lEkx6mr4r`) and found that it 
 
 ## Final structural check
 The outliner was cleaned after detecting stale child UUID references from removed Stage10 shells. Latest verification confirms: every group child points to a live element, every element belongs to a root group, 6 original group UUIDs/pivots remain, 68 cubes / 408 faces, 0 missing or out-of-bounds UVs, 0 overlapping UV pairs, all 24 chain faces remain in the dedicated hardware UV strip, and embedded texture PNGs byte-for-byte match the standalone 2048 PNGs. This remains a technical checkpoint, not a Blockbench-render-approved final.
+
+## Stage 11 — organic geometry and 3D accessory pass
+- Current model reached 105 cube elements while preserving six Figura root groups and pivots.
+- Replaced one-piece sleeve shells with separate upper/lower shells; added small contour bevels and two bodice side panels.
+- Added four raised skirt pleat panels and front/rear hem bands.
+- Split rear hair curtain into left/right inner locks plus a centre lock, and added a central fringe lock.
+- Replaced solid belt buckle block with five-part frame and pin.
+- Replaced four flat chain blocks with four hollow 3D rings made from 16 individual bars; brought the rings closer so they form a continuous draped chain.
+- Added raised silver cross insignia on both boot fronts.
+- Kept 2×2048×2048 atlases; 630 face UVs checked, 0 overlaps and 0 out-of-bounds. Embedded/standalone texture files match exactly.
+- No animation clips added; external Figura movement/Punch remains unchanged. Visual Blockbench/game review still pending.

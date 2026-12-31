@@ -80,3 +80,16 @@ The canonical reference has been replaced by `Ronovarefbest.png` (1774×887). A 
 
 ## Final structural check
 The outliner was cleaned after detecting stale child UUID references from removed Stage10 shells. Latest verification confirms: every group child points to a live element, every element belongs to a root group, 6 original group UUIDs/pivots remain, 68 cubes / 408 faces, 0 missing or out-of-bounds UVs, 0 overlapping UV pairs, all 24 chain faces remain in the dedicated hardware UV strip, and embedded texture PNGs byte-for-byte match the standalone 2048 PNGs. This remains a technical checkpoint, not a Blockbench-render-approved final.
+
+## Latest organic geometry pass — verified
+- Current model `Ronova_Figura_Slim_Stage11.bbmodel`: **105 Figura cubes**, 6 original root groups and unchanged pivots.
+- Replaced single full-length sleeve shells with separate upper shoulder and lower forearm 3D volumes.
+- Added narrow body contour bevels and split the front bodice into centre and two shaped side panels to follow the waist instead of one flat rectangular bib.
+- Added four raised front skirt pleat panels and continuous front/rear hem bands.
+- Split the rear hair curtain into two inner locks plus a new central lock, closing the rear centre gap; a centre bang lock adds a natural overlap at the fringe.
+- Replaced the single buckle block with a five-part metal frame and centre pin.
+- Replaced flat chain blocks with four hollow rectangular chain rings, built from 16 individual 3D bars; rings were tightened so they touch as one draped chain.
+- Added 3D silver cross insignia to both boot fronts (4 bars total).
+- Two embedded and standalone textures remain 2048×2048. Texture names match their standalone PNG filenames.
+- Final static validation after the latest commit: 630 faces, 0 missing UVs, 0 out-of-bounds UVs, 0 UV overlaps, 0 ungrouped elements, 0 stale group references. Embedded textures byte-for-byte match the standalone PNGs.
+- No animation clips added; original Figura root UUIDs and pivots retained. Actual Blockbench and in-game visual review is still outstanding.

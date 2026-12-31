@@ -91,3 +91,19 @@ A faithful 1K material-sheet study from the new reference is saved at `reference
 
 ## Latest material pass
 The latest 2048 atlases now include the reference palette, lilac hair strand shading, black/charcoal cloth, burgundy skirt/lining accents, a restrained bodice seam pattern and small silver cross insignia on the lower legwear overlay. Chain_Link_01–04 remain in their physical reference location at the left-front skirt edge, but their UVs occupy a separate reserved hardware region (x 1536–2000, y 1536–1622) in the detail atlas, never the skirt texture. Preserve this separation.
+
+
+## Latest organic-form and accessory build
+Current file is the 105-cube Stage11 model. The upper and lower sleeves are now separate fitted 3D shells; the torso has narrow contour bevels and a three-panel bodice front; the skirt has four raised pleats and front/rear hem bands; the back hair is split into layered left/right inner locks and a centre lock; and the fringe has a central lock. The buckle is a five-piece frame. Four chain rings are each made from four bars, positioned to meet as a draped chain. Two raised cross insignia are added to the boot fronts.
+
+### UV and current validation
+- Two independent 2048×2048 atlases remain embedded and standalone: `Ronova_Main_Shell_2048_Stage11.png` and `Ronova_Details_2048_Stage11.png`.
+- 630 faces; all have UV and texture assignments; no out-of-bounds UVs; no overlaps; no ungrouped elements; all group references valid.
+- Six original Figura root UUIDs and pivots are preserved. No embedded animations have been changed or introduced.
+
+### Next work
+1. Inspect in Blockbench Figura format, especially shoulder-to-sleeve seams, bodice edges, waist side contour, skirt pleats, chain ring intersections and boot crosses.
+2. Check rear hair lock continuity and bow alignment from back/three-quarter views.
+3. If any panel reads as a separate block, revise its thickness/angle and overlap instead of adding more decorative cubes.
+4. Check movement in Figura/Punch, preserving the external base movement hierarchy.
+5. Do not mark Stage11 final until it is visually inspected in Blockbench and in-game.
