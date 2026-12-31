@@ -73,3 +73,10 @@ The user reviewed the main body/clothing draft (`1lEkx6mr4r`) and found that it 
 - Model currently contains 68 cubes and retains the six original root Figura groups and pivots.
 - Chain link elements still sit along the left-front skirt edge as the reference indicates, but their separate UV faces are placed in a dedicated hardware block at the far-right of the secondary 2048 atlas.
 - Saved a faithful 1K reference texture-sheet study derived from `Ronovarefbest.png`; it guides material motifs but is not a production texture.
+
+
+## Stage 11 — latest texture cleanup
+- Added small silver cross insignia to the legwear/boot overlay from details visible in the new reference sheet.
+- Kept chain UV faces in a separate dedicated hardware UV strip; all 24 chain faces remain outside the skirt UV regions.
+- Rebuilt both embedded 2048 atlases and their standalone PNG files in the latest model commit.
+- Latest static validation: 68 cubes, 408 faces, 0 missing UVs, 0 invalid bounds, 0 overlapping UV pairs, 0 chain faces outside their reserved area, six original root groups preserved, no embedded animations changed/added.

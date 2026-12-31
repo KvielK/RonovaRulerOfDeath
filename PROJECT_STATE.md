@@ -69,3 +69,10 @@ The canonical reference has been replaced by `Ronovarefbest.png` (1774×887). A 
 - Chain link geometry remains at the left-front skirt edge as intended by the reference, but its 24 UV face islands are now in a reserved hardware block at the far right of the details atlas (x 1536–2000, y 1536–1622), away from skirt UV islands.
 - A new-reference Magnific 1K texture-sheet study is saved under `reference_materials/`. It closely follows the original material sheet and is for direct material matching only; it is not a production atlas and does not replace the two 2048 maps.
 - Current model contains 68 cubes and six original root groups. All texture atlases remain 2048×2048. The previous UV layout from Alice and the rejected old Magnific drafts remain excluded.
+
+
+## Latest texture refinement (Stage 11)
+- Rebuilt the main 2048 atlas with source-matched pale skin, ruby eyes, dark charcoal/burgundy fabric, lilac hair panels and subtle tailored seam accents.
+- Added small silver cross insignia to the front UV islands of the lower legwear/boot overlay, matching visible cross accents in `Ronovarefbest.png`.
+- Kept Chain_Link_01–04 UVs in their own reserved hardware strip on the details atlas (x 1536–2000, y 1536–1622). This is separate from all skirt islands; validation reports 24/24 chain faces in that region and zero UV intersections.
+- Both 2048 textures are embedded in the latest `.bbmodel` and also stored as separate PNGs. No 1K image is used as the production texture.

@@ -54,3 +54,9 @@ The user rejected the Magnific main atlas after viewing it in Magnific: it does 
 - Four side-blend test cubes were removed because their front projection showed unwanted flares. Do not reintroduce them.
 - Chain geometry remains at the left-front skirt edge, but its 24 UV face islands are isolated in a reserved hardware block on the far-right of the detail atlas, away from skirt material.
 - `reference_materials/Ronova_Texture_Sheet_Reconstruction_1k.jpg` is a faithful texture-study generated from the new reference. Use it for matching motifs, but keep the final atlases at 2048×2048.
+
+
+## Latest material/UV validation
+- Current texture pass adds small silver cross insignia to legwear/boot texture surfaces, matching the source panels.
+- Chain_Link_01–04 UV faces are isolated in the far-right hardware strip of the detail atlas (x 1536–2000, y 1536–1622); all 24 faces stay there, with zero UV overlap against skirt faces.
+- Latest model: 68 cubes, six original groups, two embedded 2048×2048 textures. Validation: 408 faces, no missing or out-of-bounds UVs, no overlaps, chain region check passes, no animation data added.

@@ -32,3 +32,12 @@ Technical checkpoint only. It still requires visual inspection in Blockbench bef
 - Chain-link UVs are isolated in a reserved hardware region (x 1536–2000, y 1536–1622) of the details atlas; they are not packed into the skirt UV region.
 - The production 2048×2048 main and detail textures remain embedded in the `.bbmodel` and saved separately.
 - A faithful 1K texture-sheet study derived from `Ronovarefbest.png` is stored in `reference_materials/` as a source for exact visual motifs only. It is not used as a substitute for the 2048 atlases.
+
+## Latest saved checkpoint — material/UV pass
+- Current Stage11 `.bbmodel`: 68 cube elements; 6 preserved root groups and pivots.
+- 2 embedded atlases remain 2048×2048 with standalone PNG files.
+- 408 cube faces are assigned. Static checks: 0 missing face assignments, 0 invalid UV bounds, 0 overlapping UV pairs.
+- Chain_Link_01–04 have 24 UV face islands in the dedicated hardware strip x 1536–2000 / y 1536–1622 of texture slot 1. None are placed in skirt UV islands.
+- Lower legwear overlay includes small silver cross details drawn from the visual cues in `Ronovarefbest.png`.
+- Torso silhouette uses six gently overlapping profiles; widths 5.4 / 5.0 / 4.4 / 3.4 / 3.5 / 4.7 from upper torso through hips. Four experimental side-flare blocks have been removed.
+- No embedded animations were added. Actual Blockbench visual inspection and Figura/in-game export checks remain outstanding; do not mark final until those checks are complete.

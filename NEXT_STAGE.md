@@ -87,3 +87,7 @@ The torso now uses six gently overlapping profiles with widths 5.4 → 5.0 → 4
 The four chain-link cubes remain physically on the left-front skirt edge as shown in the reference, but all 24 of their UV face islands now live in a reserved hardware block on the far-right of the details atlas, separate from skirt islands. Do not repack them into the skirt area.
 
 A faithful 1K material-sheet study from the new reference is saved at `reference_materials/Ronova_Texture_Sheet_Reconstruction_1k.jpg`. Use it to guide exact material motifs (hair blocks, face, black/burgundy panels, silver chain and cross details). It is reference material only, not a final mapped texture. The production model must retain the two 2048×2048 atlases.
+
+
+## Latest material pass
+The latest 2048 atlases now include the reference palette, lilac hair strand shading, black/charcoal cloth, burgundy skirt/lining accents, a restrained bodice seam pattern and small silver cross insignia on the lower legwear overlay. Chain_Link_01–04 remain in their physical reference location at the left-front skirt edge, but their UVs occupy a separate reserved hardware region (x 1536–2000, y 1536–1622) in the detail atlas, never the skirt texture. Preserve this separation.
