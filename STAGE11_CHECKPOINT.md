@@ -69,3 +69,12 @@ Technical model and UV pass only. Actual Blockbench/Figura visual review remains
 - Widened only the upper torso profile to create a more natural shoulder line, while keeping chest, under-chest, waist and hip taper intact.
 - Narrowed upper sleeve shells to 3.8 units and lower sleeves to 3.2 units, closer to the 3-unit Figura Slim arm width. Sleeve depth also reduced to avoid bulky box shoulders.
 - Repacked main-shell UVs after the shoulder shape change and repainted the main 2048 atlas. Root arm pivots were not changed.
+
+
+## Final geometry and UV pass — latest
+- Current Stage11 model has 106 cubes across the original six root groups. Original pivots remain intact; no animation clips were added/changed.
+- Shoulder transition refined: upper torso profile widened to 6.7 units, chest to 5.3, while under-chest / waist / lower waist / hip remain tapered. Upper sleeves are 3.8 units wide, lower sleeves 3.2, with reduced depth; arm root pivots unchanged.
+- Black legwear reaches the skirt hem on both legs; two separate 3D boot soles are in place. Raised cross bars remain separate geometry.
+- `HatLayer` was replaced with a shallow crown cap, exposing the face below the bangs. Hair bow remains asymmetric and has one left ribbon tail with separate UVs.
+- Main and detail atlases are both 2048×2048; embedded PNG data exactly matches standalone PNG files. All 636 face UVs are assigned, in bounds and non-overlapping; six root groups, no stale references, no ungrouped cubes. All 24 chain face islands remain in the dedicated hardware area of the detail atlas.
+- The 3D preview file is an approximate programmatic cube projection, not a Blockbench or in-game render. Visual inspection in the actual Figura/Blockbench renderer remains outstanding.

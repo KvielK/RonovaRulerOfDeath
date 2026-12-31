@@ -102,3 +102,11 @@ The outliner was cleaned after detecting stale child UUID references from remove
 - Extended both black legwear shells from ankle to skirt hem and added separate 3D soles. Kept raised cross insignia as separate 3D elements.
 - Shifted the four chain rings toward the viewer so they sit on the skirt surface rather than being buried behind the cloth.
 - Repacked the main 2048 atlas for the revised legwear and soles; repainted both embedded/standalone maps at 2048×2048.
+
+## Final geometry and UV pass — latest
+- Current Stage11 model has 106 cubes across the original six root groups. Original pivots remain intact; no animation clips were added/changed.
+- Shoulder transition refined: upper torso profile widened to 6.7 units, chest to 5.3, while under-chest / waist / lower waist / hip remain tapered. Upper sleeves are 3.8 units wide, lower sleeves 3.2, with reduced depth; arm root pivots unchanged.
+- Black legwear reaches the skirt hem on both legs; two separate 3D boot soles are in place. Raised cross bars remain separate geometry.
+- `HatLayer` was replaced with a shallow crown cap, exposing the face below the bangs. Hair bow remains asymmetric and has one left ribbon tail with separate UVs.
+- Main and detail atlases are both 2048×2048; embedded PNG data exactly matches standalone PNG files. All 636 face UVs are assigned, in bounds and non-overlapping; six root groups, no stale references, no ungrouped cubes. All 24 chain face islands remain in the dedicated hardware area of the detail atlas.
+- The 3D preview file is an approximate programmatic cube projection, not a Blockbench or in-game render. Visual inspection in the actual Figura/Blockbench renderer remains outstanding.
