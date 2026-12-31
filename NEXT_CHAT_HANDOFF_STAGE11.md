@@ -23,3 +23,9 @@
 
 ## Critical review update
 The user rejected the Magnific main atlas after viewing it in Magnific: it does not match the canonical `Ronovaref.png` in quality or design fidelity. Both generated atlases are rejected experiments. Do not reuse their art direction, invented clothing details or panel layout for production. Start from a careful visual breakdown of `Ronovaref.png`; use only visible design features. If the reference is too small to resolve details, explicitly acknowledge that and ask for a higher-quality reference rather than inventing features.
+
+## Updated canonical reference — important
+- User added `Ronovarefbest.png` to the repository `main` branch. This is now the authoritative reference: 1774×887 px (verified from PNG header; 1,935,000 bytes).
+- The old `Ronovaref.png` is only 192×96 px and is deprecated. Do not use it for future generation.
+- The new image is a composite character/reference sheet: large character views to the right and detail/panel regions to the left. Crop relevant regions for precise Magnific generations; do not reinterpret the whole collage freely.
+- The source now provides far more useful fidelity for silhouette, hair, face and clothes. It does not replace the need for a new model-specific UV layout.

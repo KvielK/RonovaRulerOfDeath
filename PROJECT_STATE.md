@@ -40,3 +40,10 @@ Stage 10 сохранён как техническая контрольная �
 
 ## User review of Magnific drafts — rejected
 The user reviewed the main atlas (`1lEkx6mr4r`) and said it does not match the canonical reference in quality or fidelity. Treat BOTH generated atlases as rejected experiments, not an approved art direction. The main result is a generic sheet of clothing-like fragments and invented costume details; retaining the palette alone is not sufficient. Do not continue or reproduce this visual approach. Return to `Ronovaref.png` and derive all visible design features directly from it. The small 192×96 reference only limits micro-detail recovery; it does not justify inventing unrelated costume pieces. If necessary, request a higher-resolution reference or make a faithful manual reference breakdown before generating more.
+
+## Canonical reference update — 2026-12-31
+- New canonical high-resolution visual reference: [`Ronovarefbest.png`](https://github.com/KvielK/RonovaRulerOfDeath/blob/main/Ronovarefbest.png) from the repository `main` branch.
+- Verified PNG dimensions from its IHDR: **1774×887 px**, file size **1,935,000 bytes**.
+- The previous `Ronovaref.png` is **192×96 px** and is deprecated as the primary reference. Do not use it for further generation when `Ronovarefbest.png` is available.
+- The new reference is a composite character sheet: detailed character views on the right and separate visual/detail panels on the left. Use the character views for silhouette, face, hair and costume; use the left panels to inspect specific clothing/material details. Crop regions for focused generation rather than feeding the whole collage indiscriminately when detail fidelity matters.
+- The new reference is about **85× the pixel count** of the old image. It is a strong source for character identity and visible costume construction, but its 1774×887 composite format does not itself supply an exact 2048×2048 model UV map or prove that every micro-detail can be recovered.

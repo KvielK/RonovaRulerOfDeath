@@ -55,3 +55,10 @@
 
 ## Rejection from user review — 2026-12-31
 The user opened the main Magnific result and judged it not to match the reference at all, especially in quality. Both texture drafts are now rejected experiments. Do not use them as the basis for the production texture, style guide, UV mapping or geometry. The main draft became generic clothing-panel art with invented details. A new attempt must first create a precise reference breakdown based only on visible `Ronovaref.png` details, then generate one small, tightly controlled visual test; inspect fidelity before any further generation. Do not generate a batch of full atlases until the visual direction is demonstrably faithful.
+
+## Canonical reference replacement
+- Use [`Ronovarefbest.png`](https://github.com/KvielK/RonovaRulerOfDeath/blob/main/Ronovarefbest.png) from `main` as the primary and authoritative art reference. Its verified dimensions are 1774×887 px.
+- The old `Ronovaref.png` is only 192×96 px; it is deprecated and must not drive future texture generation or detail decisions.
+- The new sheet includes large character views and separate detail/panel regions. For Magnific, use a selected crop of the relevant original region as the reference when generating hair, face, clothing or accessory materials. Do not ask the model to reinterpret the entire sheet as a new costume.
+- Distinguish intentional voxel/pixel-art rendering from actual low-resolution source quality. Preserve the blocky Minecraft Figura style without introducing generic fantasy details.
+- The new source improves visual fidelity substantially, but final production texture work still requires a custom independent UV layout and manual mapping. Do not call the composite image itself a UV atlas unless verified against the `.bbmodel` UV coordinates.

@@ -39,3 +39,10 @@ Stage 11 ещё не реализован. Его задача — исправ�
 
 ## Magnific drafts — rejected by user review
 The user reviewed the main body/clothing draft (`1lEkx6mr4r`) and found that it does not match `Ronovaref.png` in quality or visual content. The main atlas is generic panel-like clothing art with ungrounded costume details. Both main and accessory drafts are rejected experiments. They remain in the repo only to preserve history and must not be treated as approved or production-ready.
+
+## Canonical reference quality correction — 2026-12-31
+- The repository's new `Ronovarefbest.png` was added to `main` and reviewed.
+- Verified PNG dimensions: 1774×887 px; 1,935,000 bytes.
+- The previous `Ronovaref.png` was only 192×96 px and is deprecated as the primary visual source.
+- `Ronovarefbest.png` is a composite sheet containing larger character views and detail/panel sections, making it substantially more useful for accurate shape, hairstyle, face and costume reconstruction.
+- All new generation and modeling should follow `Ronovarefbest.png`, not the old file. The rejected Magnific 1K drafts remain rejected and should not be recycled as source artwork.

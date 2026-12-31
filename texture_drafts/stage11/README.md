@@ -17,3 +17,6 @@ The main draft currently resembles a panel layout but includes inconsistent geom
 
 ## User review status — REJECTED
 The user inspected the main body/clothing result in Magnific and said it does not match the canonical reference at all, especially in quality. Both drafts are rejected experiments. Do not apply them to the model, use them as the production texture basis, or treat their invented details as part of Ronova's design. Preserve the files only as historical failed experiments.
+
+## Reference correction
+The previous drafts were generated from the old 192×96 `Ronovaref.png` and remain rejected. A much better source is now available: `Ronovarefbest.png` (1774×887 px) in the repository `main` branch. Do not regenerate from the old reference. Any future test should use a carefully selected crop of the new reference and be checked for close visual fidelity before producing more assets.
