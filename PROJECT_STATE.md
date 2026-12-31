@@ -51,3 +51,13 @@ The user reviewed the main atlas (`1lEkx6mr4r`) and said it does not match the c
 
 ## Stage 11 reference and geometry audit
 The canonical reference has been replaced by `Ronovarefbest.png` (1774×887). A detailed feature breakdown is in `STAGE11_REFERENCE_BREAKDOWN.md`. The reference is also registered in Magnific's library as the reusable character asset `Ronova`. Stage 10's current 2048 textures must not be retained as production UV: its head uses a 64×64-style UV layout scaled into a 2048 canvas, and the rest of its atlas inherits the same rejected old mapping. The new UV must be authored from zero.
+
+
+## Stage 11 — current technical checkpoint
+- File: `Ronova_Figura_Slim_Stage11.bbmodel`.
+- New independent textures: `Ronova_Main_Shell_2048_Stage11.png` and `Ronova_Details_2048_Stage11.png`, both 2048×2048 and also embedded in the model.
+- 64 cube elements remain; six original root Figura groups, UUIDs and pivots are preserved.
+- 6 unsupported horn cubes and 4 separate bodice cup cubes were removed; sleeve shells were fitted inward to overlap the torso at the shoulder seam.
+- All 384 face UVs were rebuilt from scratch. Main atlas has 198 islands at 28 px/model-unit; detail atlas has 186 islands at 36 px/model-unit. Static rectangle-intersection tests: zero overlaps, zero out-of-bounds faces, zero missing faces.
+- No animation clips were added; Figura movement and Punch remain external.
+- Status: technically validated checkpoint, NOT visually approved in Blockbench yet. Do not call Stage 11 finished until front, rear, side and three-quarter views have been inspected and adjusted.

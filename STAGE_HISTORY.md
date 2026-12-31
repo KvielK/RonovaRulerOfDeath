@@ -55,3 +55,14 @@ The user reviewed the main body/clothing draft (`1lEkx6mr4r`) and found that it 
 - Identified six unsupported horn cubes and four separated upper-garment cup cubes as geometry that must be corrected against the new reference.
 - Identified a 0.15-unit sleeve-to-torso gap at the shoulders; adjust the fit without changing movement pivots.
 - No Stage11 geometry or final texture has been approved yet; all edits must be made only after the new UV strategy is ready.
+
+
+## Stage 11 — reference geometry and UV reconstruction checkpoint
+- Rebuilt from `Ronovarefbest.png` only.
+- Removed six horn-like cubes not supported by the reference and four separate upper-bodice cup cubes; refit both sleeve layers to overlap the torso at the shoulder line.
+- Preserved all remaining element UUIDs and the six original root-group UUIDs/pivots; current model contains 64 cubes.
+- Created two new independent 2048×2048 texture atlases: main body/clothing (198 face islands at 28 texels per model unit) and details/hair/accessories (186 islands at 36 texels per model unit).
+- Reassigned all 384 cube faces to new, non-overlapping UV islands; static checks found zero overlap, zero out-of-bounds UV and no missing texture assignment.
+- Both textures are embedded in the `.bbmodel` and also stored as standalone PNG files.
+- No embedded animations were added or modified; external Figura Slim movement/Punch remain untouched.
+- Status remains technical checkpoint pending visual Blockbench review.

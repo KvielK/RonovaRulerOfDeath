@@ -66,3 +66,17 @@ The user opened the main Magnific result and judged it not to match the referenc
 
 ## Exact reference breakdown and Stage10 audit
 Read `STAGE11_REFERENCE_BREAKDOWN.md` before making geometry or texture changes. The new source shows no horns; Stage10 has six `RNV_Horn_*` cubes to remove. Stage10's four separate `RNV_Corset_Cup_*` pieces should be consolidated into one continuous fully clothed bodice surface. Correct the small shoulder gap by fitting sleeve layers into the torso upper shell without altering arm pivots. Most importantly, discard all previous UV coordinates: Stage10's 2048 canvas still contains a 64×64-style head UV layout and earlier inherited mapping. Build a completely new layout and genuine 2048 detail.
+
+
+## Stage 11 implementation checkpoint — current
+The first reference-based reconstruction is saved as `Ronova_Figura_Slim_Stage11.bbmodel` with two embedded 2048×2048 textures and matching standalone PNGs. It contains 64 cubes and six preserved root groups. Six unsupported horn pieces and four split upper-bodice cup pieces have been removed, shoulder sleeve shells now overlap the torso shell, and all 384 face UVs have been independently repacked across two atlases. Static validation confirms zero UV overlaps, zero out-of-bounds/missing faces, positive cube dimensions and no animation data changes.
+
+### Remaining work before delivery
+1. Open the model in Blockbench with Figura Format and inspect front, three-quarter, side and rear views. Static JSON validation is not a substitute for a rendered model check.
+2. Check face orientation and eye placement on the head, including that the north face is the visible front face and the bangs overlay it correctly.
+3. Check that the sleeve/torso join, collar, lapels and skirt tiers do not clip or leave gaps.
+4. Review hair volume and the bow placement against `Ronovarefbest.png`; do not add horns or unrelated accessories.
+5. Refine materials only where the rendered result needs it. Keep the true 2048 atlases and independent UV mapping.
+6. Check Figura export and in-game movement, preserving external Punch and base movement.
+
+Do not label this checkpoint final until those visual checks are complete.

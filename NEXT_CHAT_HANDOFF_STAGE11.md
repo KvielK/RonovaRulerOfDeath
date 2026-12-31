@@ -38,3 +38,12 @@ The user rejected the Magnific main atlas after viewing it in Magnific: it does 
 - Stage10 audit found 74 cubes, six root groups, no embedded animations, two 2048 textures. However the Head UV is still a 64×64-style layout scaled into the 2048 texture; all old UV coordinates are rejected.
 - Remove unsupported horn geometry, consolidate the upper garment into a coherent bodice, close the shoulder seam, preserve six root groups/pivots and external Figura/Punch movement.
 - Do not output Stage11 until its UV is rebuilt independently and its 2048 textures contain genuine detail; do not upscale the rejected old maps.
+
+## Latest implementation checkpoint
+- Current file: `Ronova_Figura_Slim_Stage11.bbmodel` in this branch.
+- Textures: `Ronova_Main_Shell_2048_Stage11.png` and `Ronova_Details_2048_Stage11.png`, both 2048×2048 and embedded in the model.
+- Model: 64 cube elements; six original root groups and pivots retained.
+- Geometry change: removed six unsupported horn cubes and four split bodice cup cubes; adjusted sleeve shells inward to meet/overlap the torso shoulder shell.
+- UV: 384 face islands rebuilt from scratch, 198 main and 186 details; 28 px/unit and 36 px/unit respectively. Static validation: no UV overlaps, no UV outside atlas, no missing faces, positive cube dimensions.
+- Animations: none embedded or modified; preserve external Figura movement and Punch.
+- Next work: visual inspection in Blockbench front/rear/side/three-quarter, verify face UV orientation, hair/bow silhouette, shoulder seams and garment clipping. Do not claim final until visually approved.

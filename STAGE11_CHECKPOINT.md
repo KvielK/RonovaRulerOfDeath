@@ -10,3 +10,11 @@
 - No embedded animations were added or changed. Punch and base Figura movement remain external.
 
 Technical checkpoint only. It still requires visual inspection in Blockbench before being marked visually approved.
+
+## Latest verified state
+- Latest model file: `Ronova_Figura_Slim_Stage11.bbmodel`.
+- Latest standalone atlases: `Ronova_Main_Shell_2048_Stage11.png` and `Ronova_Details_2048_Stage11.png`; each PNG is 2048×2048, texture metadata in the model is 2048×2048 / UV 2048×2048.
+- Model has 64 cubes and six original root groups. Remaining element UUIDs are inherited from Stage 10; six root UUIDs and pivots match the original.
+- 384 faces assigned: 198 to main atlas, 186 to details atlas. Static rectangle intersection test: 0 overlapping UV pairs; bounds test: 0 invalid UVs; assignment test: 0 missing face textures; geometry test: 0 invalid cube dimensions.
+- Two atlas images use palette-indexed PNG with alpha and are embedded in the `.bbmodel` as data URIs. Standalone PNGs are retained for inspection/editing.
+- This is still a technical checkpoint. No genuine Blockbench visual/in-game review has yet been performed. Front/back/side/three-quarter inspection and export testing remain mandatory.
