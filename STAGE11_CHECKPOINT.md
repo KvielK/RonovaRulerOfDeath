@@ -23,3 +23,12 @@ Technical checkpoint only. It still requires visual inspection in Blockbench bef
 - Generated `reference_materials/Ronova_Texture_Sheet_Reconstruction_1k.jpg` from a direct crop of `Ronovarefbest.png`'s left texture/material panel.
 - The 1K result retained the original arrangement and recognizable hair, face, black/burgundy clothing, metal chain and silver accents. It is a useful material reference, NOT a production texture atlas and NOT a replacement for the two independent 2048 UV atlases.
 - The previous rejected Magnific experiments remain excluded; this material study is based only on the new canonical reference.
+
+
+## Latest quality pass
+- Current file has 68 cube elements and six original root groups.
+- Torso profile: six overlapping sections, widths 5.4 / 5.0 / 4.4 / 3.4 / 3.5 / 4.7 units from upper torso to hips. This creates a clearer hourglass taper; bodice front panels and belt have been narrowed to match.
+- Four experimental side-blend pieces were removed because they created unwanted flared protrusions in the front blockout projection.
+- Chain-link UVs are isolated in a reserved hardware region (x 1536–2000, y 1536–1622) of the details atlas; they are not packed into the skirt UV region.
+- The production 2048×2048 main and detail textures remain embedded in the `.bbmodel` and saved separately.
+- A faithful 1K texture-sheet study derived from `Ronovarefbest.png` is stored in `reference_materials/` as a source for exact visual motifs only. It is not used as a substitute for the 2048 atlases.

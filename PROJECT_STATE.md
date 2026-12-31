@@ -61,3 +61,11 @@ The canonical reference has been replaced by `Ronovarefbest.png` (1774×887). A 
 - All 384 face UVs were rebuilt from scratch. Main atlas has 198 islands at 28 px/model-unit; detail atlas has 186 islands at 36 px/model-unit. Static rectangle-intersection tests: zero overlaps, zero out-of-bounds faces, zero missing faces.
 - No animation clips were added; Figura movement and Punch remain external.
 - Status: technically validated checkpoint, NOT visually approved in Blockbench yet. Do not call Stage 11 finished until front, rear, side and three-quarter views have been inspected and adjusted.
+
+
+## Latest Stage 11 refinement
+- Current torso is a six-section overlapping profile, not a single rectangular shell: upper width 5.4, chest 5.0, under-chest 4.4, waist 3.4, lower waist 3.5, hip 4.7 model units. The waist is now substantially narrower than both chest and hips.
+- Four experimental side-blend cubes were removed after their blockout preview showed unwanted flared protrusions. The profile uses only gently overlapping sections; the bodice front panels and belt were narrowed to follow the waist.
+- Chain link geometry remains at the left-front skirt edge as intended by the reference, but its 24 UV face islands are now in a reserved hardware block at the far right of the details atlas (x 1536–2000, y 1536–1622), away from skirt UV islands.
+- A new-reference Magnific 1K texture-sheet study is saved under `reference_materials/`. It closely follows the original material sheet and is for direct material matching only; it is not a production atlas and does not replace the two 2048 maps.
+- Current model contains 68 cubes and six original root groups. All texture atlases remain 2048×2048. The previous UV layout from Alice and the rejected old Magnific drafts remain excluded.

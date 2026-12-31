@@ -80,3 +80,10 @@ The first reference-based reconstruction is saved as `Ronova_Figura_Slim_Stage11
 6. Check Figura export and in-game movement, preserving external Punch and base movement.
 
 Do not label this checkpoint final until those visual checks are complete.
+
+## Latest body and UV refinement
+The torso now uses six gently overlapping profiles with widths 5.4 → 5.0 → 4.4 → 3.4 → 3.5 → 4.7 units from upper torso through chest, under-chest, waist, lower waist and hips. Four experimental protruding side-blend pieces were removed after a blockout check showed they looked like flared wings. The front bodice, waist panel, piping and belt were narrowed to fit the new contour. Continue preserving a clear narrow waist without adding decorative cubes.
+
+The four chain-link cubes remain physically on the left-front skirt edge as shown in the reference, but all 24 of their UV face islands now live in a reserved hardware block on the far-right of the details atlas, separate from skirt islands. Do not repack them into the skirt area.
+
+A faithful 1K material-sheet study from the new reference is saved at `reference_materials/Ronova_Texture_Sheet_Reconstruction_1k.jpg`. Use it to guide exact material motifs (hair blocks, face, black/burgundy panels, silver chain and cross details). It is reference material only, not a final mapped texture. The production model must retain the two 2048×2048 atlases.

@@ -47,3 +47,10 @@ The user rejected the Magnific main atlas after viewing it in Magnific: it does 
 - UV: 384 face islands rebuilt from scratch, 198 main and 186 details; 28 px/unit and 36 px/unit respectively. Static validation: no UV overlaps, no UV outside atlas, no missing faces, positive cube dimensions.
 - Animations: none embedded or modified; preserve external Figura movement and Punch.
 - Next work: visual inspection in Blockbench front/rear/side/three-quarter, verify face UV orientation, hair/bow silhouette, shoulder seams and garment clipping. Do not claim final until visually approved.
+
+## Latest torso/texture decisions
+- Current model contains 68 cubes and six original root groups.
+- Torso silhouette uses six overlapping profiles: upper 5.4, chest 5.0, under-chest 4.4, waist 3.4, lower-waist 3.5, hips 4.7 units. Bodice panels, piping and belt are fitted to the narrow waist.
+- Four side-blend test cubes were removed because their front projection showed unwanted flares. Do not reintroduce them.
+- Chain geometry remains at the left-front skirt edge, but its 24 UV face islands are isolated in a reserved hardware block on the far-right of the detail atlas, away from skirt material.
+- `reference_materials/Ronova_Texture_Sheet_Reconstruction_1k.jpg` is a faithful texture-study generated from the new reference. Use it for matching motifs, but keep the final atlases at 2048×2048.

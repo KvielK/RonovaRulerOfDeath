@@ -66,3 +66,10 @@ The user reviewed the main body/clothing draft (`1lEkx6mr4r`) and found that it 
 - Both textures are embedded in the `.bbmodel` and also stored as standalone PNG files.
 - No embedded animations were added or modified; external Figura Slim movement/Punch remain untouched.
 - Status remains technical checkpoint pending visual Blockbench review.
+
+## Stage 11 — latest body-profile refinement
+- Removed four experimental side blend cubes after an approximate front projection showed unwanted flared protrusions.
+- Replaced the wide torso shell with six overlapping body profiles: 5.4 upper, 5.0 chest, 4.4 under-chest, 3.4 waist, 3.5 lower waist, 4.7 hip units. Fitted bodice panels, piping and belt were narrowed to follow the waist.
+- Model currently contains 68 cubes and retains the six original root Figura groups and pivots.
+- Chain link elements still sit along the left-front skirt edge as the reference indicates, but their separate UV faces are placed in a dedicated hardware block at the far-right of the secondary 2048 atlas.
+- Saved a faithful 1K reference texture-sheet study derived from `Ronovarefbest.png`; it guides material motifs but is not a production texture.
