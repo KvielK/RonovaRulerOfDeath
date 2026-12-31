@@ -1,0 +1,548 @@
+{
+  "schema": "ronova-stage20-uv-map-v1",
+  "texture_size": [
+    2048,
+    2048
+  ],
+  "tile_grid": {
+    "columns": 4,
+    "rows": 4,
+    "tile_size": [
+      512,
+      512
+    ],
+    "origin": "top-left",
+    "uv_units": "pixels"
+  },
+  "source_upscale": {
+    "source_size": [
+      1254,
+      1254
+    ],
+    "target_size": [
+      2048,
+      2048
+    ],
+    "method": "nearest-neighbor",
+    "note": "Preserves original pixel-art edges; does not invent detail beyond the 1254px source."
+  },
+  "elements": [
+    {
+      "element": "RNV_Hair_Left_Layered_Lock_1",
+      "atlas": "Ronova_3D_Hair_Decor_Atlas_2048.png",
+      "tile": [
+        0,
+        0
+      ],
+      "tile_px": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "unique_element_slot": 0
+    },
+    {
+      "element": "RNV_Hair_Left_Layered_Lock_2",
+      "atlas": "Ronova_3D_Hair_Decor_Atlas_2048.png",
+      "tile": [
+        0,
+        2
+      ],
+      "tile_px": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "unique_element_slot": 1
+    },
+    {
+      "element": "RNV_Hair_Left_Layered_Lock_3",
+      "atlas": "Ronova_3D_Hair_Decor_Atlas_2048.png",
+      "tile": [
+        1,
+        2
+      ],
+      "tile_px": [
+        1024,
+        512,
+        1536,
+        1024
+      ],
+      "unique_element_slot": 2
+    },
+    {
+      "element": "RNV_Hair_Left_Layered_Lock_4",
+      "atlas": "Ronova_3D_Hair_Decor_Atlas_2048.png",
+      "tile": [
+        3,
+        0
+      ],
+      "tile_px": [
+        0,
+        1536,
+        512,
+        2048
+      ],
+      "unique_element_slot": 3
+    },
+    {
+      "element": "RNV_Hair_Left_Layered_Lock_5",
+      "atlas": "Ronova_3D_Hair_Decor_Atlas_2048.png",
+      "tile": [
+        0,
+        0
+      ],
+      "tile_px": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "unique_element_slot": 4
+    },
+    {
+      "element": "RNV_Hair_Right_Layered_Lock_1",
+      "atlas": "Ronova_3D_Hair_Decor_Atlas_2048.png",
+      "tile": [
+        0,
+        2
+      ],
+      "tile_px": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "unique_element_slot": 5
+    },
+    {
+      "element": "RNV_Hair_Right_Layered_Lock_2",
+      "atlas": "Ronova_3D_Hair_Decor_Atlas_2048.png",
+      "tile": [
+        1,
+        2
+      ],
+      "tile_px": [
+        1024,
+        512,
+        1536,
+        1024
+      ],
+      "unique_element_slot": 6
+    },
+    {
+      "element": "RNV_Hair_Right_Layered_Lock_3",
+      "atlas": "Ronova_3D_Hair_Decor_Atlas_2048.png",
+      "tile": [
+        3,
+        0
+      ],
+      "tile_px": [
+        0,
+        1536,
+        512,
+        2048
+      ],
+      "unique_element_slot": 7
+    },
+    {
+      "element": "RNV_Hair_Right_Layered_Lock_4",
+      "atlas": "Ronova_3D_Hair_Decor_Atlas_2048.png",
+      "tile": [
+        0,
+        0
+      ],
+      "tile_px": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "unique_element_slot": 8
+    },
+    {
+      "element": "RNV_Hair_Right_Layered_Lock_5",
+      "atlas": "Ronova_3D_Hair_Decor_Atlas_2048.png",
+      "tile": [
+        0,
+        2
+      ],
+      "tile_px": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "unique_element_slot": 9
+    },
+    {
+      "element": "RNV_Hair_Left_FaceFraming_Ribbon_1",
+      "atlas": "Ronova_3D_Hair_Decor_Atlas_2048.png",
+      "tile": [
+        1,
+        2
+      ],
+      "tile_px": [
+        1024,
+        512,
+        1536,
+        1024
+      ],
+      "unique_element_slot": 10
+    },
+    {
+      "element": "RNV_Hair_Left_FaceFraming_Ribbon_2",
+      "atlas": "Ronova_3D_Hair_Decor_Atlas_2048.png",
+      "tile": [
+        3,
+        0
+      ],
+      "tile_px": [
+        0,
+        1536,
+        512,
+        2048
+      ],
+      "unique_element_slot": 11
+    },
+    {
+      "element": "RNV_Hair_Left_FaceFraming_Ribbon_3",
+      "atlas": "Ronova_3D_Hair_Decor_Atlas_2048.png",
+      "tile": [
+        0,
+        0
+      ],
+      "tile_px": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "unique_element_slot": 12
+    },
+    {
+      "element": "RNV_Hair_Right_FaceFraming_Ribbon_1",
+      "atlas": "Ronova_3D_Hair_Decor_Atlas_2048.png",
+      "tile": [
+        0,
+        2
+      ],
+      "tile_px": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "unique_element_slot": 13
+    },
+    {
+      "element": "RNV_Hair_Right_FaceFraming_Ribbon_2",
+      "atlas": "Ronova_3D_Hair_Decor_Atlas_2048.png",
+      "tile": [
+        1,
+        2
+      ],
+      "tile_px": [
+        1024,
+        512,
+        1536,
+        1024
+      ],
+      "unique_element_slot": 14
+    },
+    {
+      "element": "RNV_Hair_Right_FaceFraming_Ribbon_3",
+      "atlas": "Ronova_3D_Hair_Decor_Atlas_2048.png",
+      "tile": [
+        3,
+        0
+      ],
+      "tile_px": [
+        0,
+        1536,
+        512,
+        2048
+      ],
+      "unique_element_slot": 15
+    },
+    {
+      "element": "RNV_Hair_Bow_Ribbon_Tail_Left_1",
+      "atlas": "Ronova_3D_Costume_Detail_Atlas_2048.png",
+      "tile": [
+        0,
+        2
+      ],
+      "tile_px": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "unique_element_slot": 0
+    },
+    {
+      "element": "RNV_Hair_Bow_Ribbon_Tail_Left_2",
+      "atlas": "Ronova_3D_Costume_Detail_Atlas_2048.png",
+      "tile": [
+        2,
+        3
+      ],
+      "tile_px": [
+        1536,
+        1024,
+        2048,
+        1536
+      ],
+      "unique_element_slot": 1
+    },
+    {
+      "element": "RNV_Hair_Bow_Ribbon_Tail_Right_1",
+      "atlas": "Ronova_3D_Costume_Detail_Atlas_2048.png",
+      "tile": [
+        0,
+        2
+      ],
+      "tile_px": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "unique_element_slot": 2
+    },
+    {
+      "element": "RNV_Hair_Bow_Ribbon_Tail_Right_2",
+      "atlas": "Ronova_3D_Costume_Detail_Atlas_2048.png",
+      "tile": [
+        2,
+        3
+      ],
+      "tile_px": [
+        1536,
+        1024,
+        2048,
+        1536
+      ],
+      "unique_element_slot": 3
+    },
+    {
+      "element": "RNV_Dress_Skirt_Raised_Seam_Left_1",
+      "atlas": "Ronova_3D_Costume_Detail_Atlas_2048.png",
+      "tile": [
+        2,
+        0
+      ],
+      "tile_px": [
+        0,
+        1024,
+        512,
+        1536
+      ],
+      "unique_element_slot": 4
+    },
+    {
+      "element": "RNV_Dress_Skirt_Raised_Seam_Left_2",
+      "atlas": "Ronova_3D_Costume_Detail_Atlas_2048.png",
+      "tile": [
+        2,
+        1
+      ],
+      "tile_px": [
+        512,
+        1024,
+        1024,
+        1536
+      ],
+      "unique_element_slot": 5
+    },
+    {
+      "element": "RNV_Dress_Skirt_Raised_Seam_Left_3",
+      "atlas": "Ronova_3D_Costume_Detail_Atlas_2048.png",
+      "tile": [
+        2,
+        2
+      ],
+      "tile_px": [
+        1024,
+        1024,
+        1536,
+        1536
+      ],
+      "unique_element_slot": 6
+    },
+    {
+      "element": "RNV_Dress_Skirt_Raised_Seam_Left_4",
+      "atlas": "Ronova_3D_Costume_Detail_Atlas_2048.png",
+      "tile": [
+        3,
+        0
+      ],
+      "tile_px": [
+        0,
+        1536,
+        512,
+        2048
+      ],
+      "unique_element_slot": 7
+    },
+    {
+      "element": "RNV_Dress_Skirt_Raised_Seam_Right_1",
+      "atlas": "Ronova_3D_Costume_Detail_Atlas_2048.png",
+      "tile": [
+        2,
+        0
+      ],
+      "tile_px": [
+        0,
+        1024,
+        512,
+        1536
+      ],
+      "unique_element_slot": 8
+    },
+    {
+      "element": "RNV_Dress_Skirt_Raised_Seam_Right_2",
+      "atlas": "Ronova_3D_Costume_Detail_Atlas_2048.png",
+      "tile": [
+        2,
+        1
+      ],
+      "tile_px": [
+        512,
+        1024,
+        1024,
+        1536
+      ],
+      "unique_element_slot": 9
+    },
+    {
+      "element": "RNV_Dress_Skirt_Raised_Seam_Right_3",
+      "atlas": "Ronova_3D_Costume_Detail_Atlas_2048.png",
+      "tile": [
+        2,
+        2
+      ],
+      "tile_px": [
+        1024,
+        1024,
+        1536,
+        1536
+      ],
+      "unique_element_slot": 10
+    },
+    {
+      "element": "RNV_Dress_Skirt_Raised_Seam_Right_4",
+      "atlas": "Ronova_3D_Costume_Detail_Atlas_2048.png",
+      "tile": [
+        3,
+        0
+      ],
+      "tile_px": [
+        0,
+        1536,
+        512,
+        2048
+      ],
+      "unique_element_slot": 11
+    },
+    {
+      "element": "RNV_Dress_Hem_Accent_Left",
+      "atlas": "Ronova_3D_Costume_Detail_Atlas_2048.png",
+      "tile": [
+        3,
+        1
+      ],
+      "tile_px": [
+        512,
+        1536,
+        1024,
+        2048
+      ],
+      "unique_element_slot": 12
+    },
+    {
+      "element": "RNV_Dress_Hem_Accent_Right",
+      "atlas": "Ronova_3D_Costume_Detail_Atlas_2048.png",
+      "tile": [
+        3,
+        1
+      ],
+      "tile_px": [
+        512,
+        1536,
+        1024,
+        2048
+      ],
+      "unique_element_slot": 13
+    },
+    {
+      "element": "RNV_Bodice_Seam_Left_Upper",
+      "atlas": "Ronova_3D_Costume_Detail_Atlas_2048.png",
+      "tile": [
+        1,
+        1
+      ],
+      "tile_px": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "unique_element_slot": 14
+    },
+    {
+      "element": "RNV_Bodice_Seam_Right_Upper",
+      "atlas": "Ronova_3D_Costume_Detail_Atlas_2048.png",
+      "tile": [
+        2,
+        1
+      ],
+      "tile_px": [
+        512,
+        1024,
+        1024,
+        1536
+      ],
+      "unique_element_slot": 15
+    },
+    {
+      "element": "RNV_Sleeve_Cuff_Accent_Left",
+      "atlas": "Ronova_3D_Costume_Detail_Atlas_2048.png",
+      "tile": [
+        2,
+        0
+      ],
+      "tile_px": [
+        0,
+        1024,
+        512,
+        1536
+      ],
+      "unique_element_slot": 16
+    },
+    {
+      "element": "RNV_Sleeve_Cuff_Accent_Right",
+      "atlas": "Ronova_3D_Costume_Detail_Atlas_2048.png",
+      "tile": [
+        2,
+        2
+      ],
+      "tile_px": [
+        1024,
+        1024,
+        1536,
+        1536
+      ],
+      "unique_element_slot": 17
+    }
+  ],
+  "application_rules": [
+    "This is an allocation plan, not evidence that UV coordinates have already been written into a Blockbench model.",
+    "Each of the 34 elements must receive its own non-overlapping UV island; where multiple elements share a material tile, subdivide that tile into unique subregions.",
+    "Split the six cube faces into separate sub-islands inside the element allocation; do not reuse one rectangle for all six faces.",
+    "Keep original element UUIDs, geometry, origins, rotations and six Figura roots unchanged.",
+    "Do not change torso or skirt foundation mesh UVs in this pass."
+  ]
+}
