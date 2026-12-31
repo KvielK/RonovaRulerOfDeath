@@ -36,3 +36,7 @@ Stage 10 сохранён как техническая контрольная �
 - Both are 1024×1024 drafts, not final 2048×2048 production textures, and neither is mapped to the model's UVs.
 - Main draft needs cleanup and validation; accessory draft contains ornamental motifs that may not belong to the canonical reference.
 - Magnific Free currently blocks 2K generation and its upscaler. Do not use external upscaling as a fake substitute for real 2K detail. Revisit when the working UV layout exists and 2K capability is available.
+
+
+## User review of Magnific drafts — rejected
+The user reviewed the main atlas (`1lEkx6mr4r`) and said it does not match the canonical reference in quality or fidelity. Treat BOTH generated atlases as rejected experiments, not an approved art direction. The main result is a generic sheet of clothing-like fragments and invented costume details; retaining the palette alone is not sufficient. Do not continue or reproduce this visual approach. Return to `Ronovaref.png` and derive all visible design features directly from it. The small 192×96 reference only limits micro-detail recovery; it does not justify inventing unrelated costume pieces. If necessary, request a higher-resolution reference or make a faithful manual reference breakdown before generating more.

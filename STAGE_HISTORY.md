@@ -35,3 +35,7 @@ Stage 11 ещё не реализован. Его задача — исправ�
 - Main body/clothing concept has imperfect panels and needs substantial cleanup; accessory concept is too ornate and may contain unreferenced motifs.
 - Neither image uses the model's UV map. They are not import-ready and are not the final requested 2048×2048 textures.
 - Magnific Free currently allows Auto 1K generation only; 2K generation and Magnific upscale are plan-gated.
+
+
+## Magnific drafts — rejected by user review
+The user reviewed the main body/clothing draft (`1lEkx6mr4r`) and found that it does not match `Ronovaref.png` in quality or visual content. The main atlas is generic panel-like clothing art with ungrounded costume details. Both main and accessory drafts are rejected experiments. They remain in the repo only to preserve history and must not be treated as approved or production-ready.

@@ -14,3 +14,6 @@ These images were generated from the canonical `Ronovaref.png` in Magnific on th
 - Do not mistake enlarging a 1K file to 2K for true 2K texture detail.
 
 The main draft currently resembles a panel layout but includes inconsistent geometry-like shapes; the accessory draft is more ornate than the reference warrants. Both need selection, cleanup and proper UV mapping before production use.
+
+## User review status — REJECTED
+The user inspected the main body/clothing result in Magnific and said it does not match the canonical reference at all, especially in quality. Both drafts are rejected experiments. Do not apply them to the model, use them as the production texture basis, or treat their invented details as part of Ronova's design. Preserve the files only as historical failed experiments.

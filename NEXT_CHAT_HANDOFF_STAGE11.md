@@ -19,3 +19,7 @@
 - They are each 1024×1024, not mapped to UV, and explicitly not accepted as production textures. The main atlas needs rework; the accessory atlas may over-invent decorative shapes.
 - Magnific Free cannot create 2K or upscale on this account. Do not pretend an interpolated 1K image is true 2K detail.
 - Use these drafts only as a palette/material direction after the new independent UV layout is designed. Do not use Alice UV under any circumstances.
+
+
+## Critical review update
+The user rejected the Magnific main atlas after viewing it in Magnific: it does not match the canonical `Ronovaref.png` in quality or design fidelity. Both generated atlases are rejected experiments. Do not reuse their art direction, invented clothing details or panel layout for production. Start from a careful visual breakdown of `Ronovaref.png`; use only visible design features. If the reference is too small to resolve details, explicitly acknowledge that and ask for a higher-quality reference rather than inventing features.

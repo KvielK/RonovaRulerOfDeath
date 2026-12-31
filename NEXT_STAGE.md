@@ -51,3 +51,7 @@
 - These are 1024×1024 and not UV-aligned; do not apply directly to the model.
 - Main draft's body/clothing panels need cleanup and selection; addon atlas is overly ornate and may invent details. Preserve only motifs supported by `Ronovaref.png`.
 - Production texture creation remains blocked on designing the new independent UV layout and access to true 2K output. Do not upscale the 1K drafts and claim compliance.
+
+
+## Rejection from user review — 2026-12-31
+The user opened the main Magnific result and judged it not to match the reference at all, especially in quality. Both texture drafts are now rejected experiments. Do not use them as the basis for the production texture, style guide, UV mapping or geometry. The main draft became generic clothing-panel art with invented details. A new attempt must first create a precise reference breakdown based only on visible `Ronovaref.png` details, then generate one small, tightly controlled visual test; inspect fidelity before any further generation. Do not generate a batch of full atlases until the visual direction is demonstrably faithful.
