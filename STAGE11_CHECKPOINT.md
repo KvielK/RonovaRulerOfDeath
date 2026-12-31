@@ -13,3 +13,9 @@
 
 ## Status
 Technical model and UV pass only. Actual Blockbench/Figura visual review remains necessary; do not mark as finished until front, side, rear and three-quarter views are inspected.
+
+## Additional geometry details
+- Added a central rear hair lock to close the gap between the two inner rear locks. It intentionally shares the same hair material UVs as the adjacent locks.
+- Added raised silver cross insignia to both boot fronts. The 3D cross bars intentionally reuse the same silver-metal material islands as the chain bars.
+- Tightened the four chain ring centres so adjacent hollow rectangular links touch and read as one draped chain.
+- Standardized embedded texture names to match the Stage11 PNG filenames.
