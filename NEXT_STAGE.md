@@ -1,25 +1,25 @@
-# Stage 19 — final integration and acceptance
+# Stage 20 — UV, texture graphics and final integration
 
 ## Baseline
-Use `Ronova_Figura_Slim_Stage18.bbmodel` as the current near-final candidate. Do not restart from Stage 13/14/15. Canonical art reference remains `Ronovarefbest.png` on `main`.
+Use `Ronova_Figura_Slim_Stage19.bbmodel`. It adds 34 dedicated 3D detail elements to the existing hair and costume while preserving the six Figura roots. Keep Stage 18 as the rollback candidate.
 
-## Stage 19 order of work
-1. Import the Stage 18 file in the target Blockbench version with the Figura plugin enabled. Resolve any importer warnings before editing geometry.
-2. Inspect front, three-quarter, side, rear, top and underside views at consistent scale. Compare the silhouette, hair fall, waist/bodice transition, sleeve taper, skirt flare and boot proportions to the canonical reference.
-3. Check the skirt/body and hair/body overlaps at close range for clipping, visible gaps, z-fighting and unexpected hidden faces.
-4. Check all six original Figura root groups and pivots after import. Confirm that the existing movement and Punch animation setup is unchanged.
-5. Run idle, walk and Punch tests in Minecraft/Figura. Confirm that sleeves, hair, skirt tiers and boot layers do not intersect badly during motion.
-6. Only make corrections supported by an observed issue. Avoid broad coordinate changes without a render and do not add geometry merely to increase element count.
-7. If texture edits are required, edit the relevant atlas region at native 2048×2048 resolution, inspect the result in the model, and keep a separate backup of the previous texture source.
-8. Run static structural checks again, then save a final candidate and a concise changelog.
+## Work order
+1. Inspect the new geometry in Blockbench from front, 3/4, side, rear, top and underside.
+2. Check hair locks for overlaps with the head and one another; inspect skirt seams and hem accents for intersections with the skirt foundation and tier pieces.
+3. Build a deliberate UV allocation for the added details. Avoid accidental overlap; intentional shared UVs must be documented.
+4. Paint/refine native 2048×2048 graphics against the canonical `Ronovarefbest.png`: pale lavender/white hair accents; dark black/red dress materials; restrained red trim and silver/cross accents. Do not introduce unrelated colors or generic decorative clutter.
+5. Inspect the complete texture atlas at native resolution and on the model. Preserve all previous texture sources as rollback.
+6. Confirm six original Figura roots, UUIDs, origins, pivots and child membership.
+7. Import/export with Figura plugin; resolve actual importer warnings.
+8. Test idle, walk and Punch in Minecraft. Record screenshots/logs for front, 3/4, side and rear.
+9. Correct only observed issues, rerun static checks, then create a final candidate and changelog.
 
-## Acceptance criteria
-- No importer errors or missing texture slots.
-- All six original Figura roots, UUIDs, pivots and hierarchy membership remain intact.
-- No missing mesh vertices, invalid UVs, degenerate faces or inverted winding.
-- No visible clipping/gaps/z-fighting in the required static views.
-- Idle, walk and Punch remain functional.
-- The model reads as one coherent character and remains faithful to the reference rather than accumulating unrelated decoration.
+## Static baseline after Stage 19
+- 129 elements, including 34 added 3D details.
+- 912/888 torso mesh and 640/608 skirt foundation mesh.
+- Unique element UUIDs; all elements referenced by exactly one existing root.
+- No missing outliner references, invalid cube bounds or out-of-range UV coordinates.
+- Existing texture sources retained unchanged.
 
-## Important boundary
-Stage 18 has passed static structural checks only. Do not mark Stage 19 or the project final until the actual Blockbench and in-game checks have been performed. If the target environment cannot be accessed by the assistant, ask for the resulting screenshots/logs instead of claiming a visual pass.
+## Acceptance boundary
+Stage 19 has passed static structural checks only. Do not call Stage 20 or the project final until the target Blockbench Figura import and in-game idle/walk/Punch tests have actually been completed. If the runtime is unavailable, request the resulting screenshots/logs instead of claiming visual acceptance.
