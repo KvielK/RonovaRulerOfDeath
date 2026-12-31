@@ -49,3 +49,8 @@ Technical model and UV pass only. Actual Blockbench/Figura visual review remains
 - Added separate 3D boot sole bars beneath each foot; the silver crosses remain separate raised 3D overlays.
 - Rebuilt all main-shell UV islands for the changed geometry and repainted the main 2048×2048 texture. Right/left legs and pants layers now use dark charcoal legwear material rather than skin tones.
 - Six original Figura movement groups and pivots remain unchanged.
+
+
+## Crown hair UV correction
+- Moved `RNV_Hair_Crown_Cap` off the old HatLayer main-atlas strip and assigned six separate, non-overlapping hair islands in the details atlas. This removed hidden overlaps with repacked body/leg UVs.
+- Repainted and re-embedded the detail atlas at 2048×2048. Main and detail textures remain separate and exact 2048×2048 maps.
