@@ -149,3 +149,11 @@ The outliner was cleaned after detecting stale child UUID references from remove
 - All three model-embedded image data URIs match the standalone PNG files byte-for-byte; each PNG is 2048×2048.
 - Six original Figura root group UUIDs/pivots are unchanged. No animation clips or arm/leg pivots were changed.
 - This is a structure/UV validation only. The target Blockbench Figura import and in-game idle/walk/Punch tests still need to be performed before visual approval.
+
+
+## Stage 13 — continuous skirt foundation (2026-12-31)
+- Created isolated branch `ronova-figura-stage13-work` from Stage12 commit `c99e53b307aa43ad384a532eb77adafba5f63bdb`; the Stage12 branch itself is unchanged.
+- Added the mesh `RNV_Skirt_Foundation_Mesh` under the original Body group: 20 profile rings × 32 circumferential segments, 640 shared vertices and 608 quad faces. It sits as a continuous base layer under the existing front/back panels, side panels, pleats, tiers, lining and hem accents.
+- Added `Ronova_Skirt_Foundation_2048_Stage13.png`, a separate original 2048×2048 indexed pixel-art atlas with an independent UV region and texture slot 3. The first three Stage12 textures are preserved byte-for-byte.
+- Static validation: 608 outward normals, 0 inward and 0 degenerate; 0 missing UVs; 0 out-of-bounds UVs; 0 incorrect texture slots. Six original root group UUIDs/origins, arm/leg pivots and animation data unchanged.
+- The branch is a technical checkpoint only. Blockbench Figura rendering, Figura export and Minecraft idle/walk/Punch remain untested; do not mark the stage final before those checks.
