@@ -100,3 +100,11 @@ The outliner was cleaned after detecting stale child UUID references from remove
 - Static checks from a fresh GitHub read: 648 faces; 0 missing/bad UVs, 0 overlaps, 0 invalid texture slots, 0 invalid cube dimensions, 0 bad hierarchy references, 0 ungrouped elements. All 96 chain UV faces in their dedicated area. Both embedded texture data URIs match the standalone PNG contents byte-for-byte.
 - Six original Figura root group UUIDs and pivots are intact. No animation clips added; external base movement and Punch untouched.
 - Do not use the older previews as current: `previews/Stage11_*` are from an earlier approximate state. A real Blockbench render and in-game Figura test have not been performed yet.
+
+
+## Latest texture/UV density and material pass (2026-12-31)
+- Main atlas now separates pale skin, near-black garment, burgundy skirt lining, sleeve/cuff trims, silver piping, ruby belt insert and charcoal legwear using the existing geometry-matched UV faces. No new motifs were added beyond details visible in `Ronovarefbest.png`.
+- Secondary atlas was fully re-unwrapped: non-hardware detail surfaces use 44 px per model unit; chain, buckle and boot hardware use 52 px per model unit. Both retain 6 px padding/edge extrusion on a true 2048×2048 canvas.
+- Hardware UV stays in the reserved lower-right region; chain remains on the left-front skirt and in front of the skirt surface. Crown cap and asymmetric ribbon tail use dedicated detail islands.
+- No Alice UV or rejected Magnific experiments were reused. Both embedded texture data and separate PNGs are kept synchronized.
+- The current model remains cube-based Figura geometry; no unsupported mesh primitives were introduced. True visual smoothing beyond overlapping, fitted and angled cube forms requires inspection in the Figura/Blockbench renderer before further geometry edits.

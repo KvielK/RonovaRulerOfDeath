@@ -94,3 +94,10 @@ Technical model and UV pass only. Actual Blockbench/Figura visual review remains
 - Two embedded and standalone 2048×2048 maps: main 348 faces at 20 px/unit; detail 204 non-chain faces at 24 px/unit plus 96 chain faces at 22 px/unit in a dedicated bottom strip.
 - Verified from repository read-back: missing UV 0; invalid bounds 0; overlapping UV pairs 0; incorrect texture slots 0; invalid cube dimensions 0; invalid group child references 0; ungrouped elements 0; chain faces outside reserved strip 0; embedded PNG equality [true,true].
 - Actual Blockbench/Figura rendered inspection is still pending. The current `previews/Stage11_*` files are older approximate previews and must not be treated as the latest geometry.
+
+## Latest texture/UV density and material pass (2026-12-31)
+- Main atlas now separates pale skin, near-black garment, burgundy skirt lining, sleeve/cuff trims, silver piping, ruby belt insert and charcoal legwear using the existing geometry-matched UV faces. No new motifs were added beyond details visible in `Ronovarefbest.png`.
+- Secondary atlas was fully re-unwrapped: non-hardware detail surfaces use 44 px per model unit; chain, buckle and boot hardware use 52 px per model unit. Both retain 6 px padding/edge extrusion on a true 2048×2048 canvas.
+- Hardware UV stays in the reserved lower-right region; chain remains on the left-front skirt and in front of the skirt surface. Crown cap and asymmetric ribbon tail use dedicated detail islands.
+- No Alice UV or rejected Magnific experiments were reused. Both embedded texture data and separate PNGs are kept synchronized.
+- The current model remains cube-based Figura geometry; no unsupported mesh primitives were introduced. True visual smoothing beyond overlapping, fitted and angled cube forms requires inspection in the Figura/Blockbench renderer before further geometry edits.
