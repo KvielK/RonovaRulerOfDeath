@@ -64,3 +64,8 @@ Technical model and UV pass only. Actual Blockbench/Figura visual review remains
 - Four hollow chain rings have been shifted forward onto the front skirt surface. UVs remain reserved in the hardware region.
 - Repacked the main-shell UV atlas for updated legwear/soles and moved the crown into dedicated detail UVs. Both embedded texture atlases remain 2048×2048 with matching standalone PNGs.
 - `previews/Stage11_Organic_3D_Render_Approx.png` is a generated approximate projection only. It is not a real Blockbench/Figura render. Final visual inspection is still outstanding.
+
+## Shoulder and sleeve refinement
+- Widened only the upper torso profile to create a more natural shoulder line, while keeping chest, under-chest, waist and hip taper intact.
+- Narrowed upper sleeve shells to 3.8 units and lower sleeves to 3.2 units, closer to the 3-unit Figura Slim arm width. Sleeve depth also reduced to avoid bulky box shoulders.
+- Repacked main-shell UVs after the shoulder shape change and repainted the main 2048 atlas. Root arm pivots were not changed.
